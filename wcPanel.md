@@ -1,0 +1,156 @@
+wcPanel API
+===========
+
+The public interface for the docking panel, it contains a layout that can be filled with custom elements and a number of convenience functions for use.
+
+****
+## new wcPanel(type) ##
+    You should not be constructing these by hand, instead use wcDocker.addPanel() for proper construction.
+
+**type**  
+Type: String  
+The type name of the panel, pre-registered using wcDocker.registerPanelType().
+
+****
+## docker() ##
+    Provides access to the main wcDocker object.
+
+****
+## title(title) ##
+    Gets, or Sets the displayed title for this panel.
+
+**title**  
+Type: String  
+If supplied, will assign a new title for this panel.  
+
+****
+## layout() ##
+    Provides access to the internal wcLayout object.
+
+****
+## focus(flash) ##
+    Brings this panel into focus by making its floating window top-most and activating its current tab item.
+
+**flash**  
+Type: Boolean  
+An optional parameter to cause a flashing effect on the window.  
+
+****
+## pos(x, y) ##
+    Gets, or Sets the desired starting position for the panel.  Note: Setting the position only works
+    during the creation callback of a new panel and only if it is floating.
+
+**x, y**  
+Type: Number  
+The desired X and Y screen position (in a percentage value from 0-1) in which to center the floating panel.
+
+****
+## size(x, y) ##
+    Sets the initial desired size of the panel.  Note: Setting the size will only work during
+    the creation callback of a new panel.
+
+**x, y**  
+Type: Number  
+The desired X and Y size, in pixels, for the panel.  
+
+****
+## minSize ##
+    Designates a minimum constraint size for this panel.  It is recommended that you minimize use of
+    this function except in extreme circumstances, as it can severely limit the users interaction.
+
+**x, y**  
+Type: Number  
+The minimum X and Y size, in pixels, for this panel.  
+
+****
+## maxSize(x, y) ##
+    Designates a maximum constraint size for this panel.  It is recommended that you minimize use of
+    this function except in extreme circumstances, as it can severely limit the users interaction.
+
+**x, y**  
+Type: Number  
+The maximum X and Y size, in pixels, for this panel.  
+
+****
+## scroll(x, y) ##
+    Either scrolls the panel to a given position, or retrieves the current scroll position.
+
+**x, y**  
+Type: Number  
+If supplied, will assign a new X and Y scroll position for the panel.  
+
+****
+## scrollable(x, y) ##
+    Designates whether the inner layout can show its scroll bars (if needed).
+    By default, x and y scroll is enabled.
+
+**x, y**  
+Type: Boolean  
+Whether the layout can scroll in a direction.  
+
+****
+## moveable(enabled) ##
+    Gets, or Sets the moveable status of the panel.  A non-moving panel appears with no title bar and no
+    panels can be docked relative to it.
+
+**enabled**  
+Type: Boolean  
+If supplied, will assign whether the panel can be moved.  
+
+****
+## closeable(enabled) ##
+    Gets, or Sets whether the panel can be closed by the user via 'X' button.
+
+**enabled**  
+Type: Boolean  
+If supplied, will assign whether the panel can be closed.  
+
+****
+## close() ##
+    Closes the panel, this can be done even if closeable is not enabled.
+
+****
+## on(eventType, handler) ##
+    Registers the panel to receive an event.
+
+**eventType**  
+Type: String  
+The event type, case sensitive. Any type name can be used and triggered manually, however,
+the following event types are used internally and are defined by the following:  
+wcDocker.EVENT_CLOSED         = 'closed' = When the panel has been closed and is about to be destroyed.  
+wcDocker.EVENT_ATTACHED       = 'attached' = When the panel has changed from a floating panel to a docked panel.  
+wcDocker.EVENT_DETACHED       = 'detached' = When the panel has changed from a docked panel to a floating panel.  
+wcDocker.EVENT_MOVED          = 'moved' = Whenever the position of the panel has changed.  
+wcDocker.EVENT_RESIZED        = 'resized' = Whenever the size of the panel has changed.  
+wcDocker.EVENT_SAVE_LAYOUT    = 'save_layout' = Whenever the layout is being saved on this panel.  
+wcDocker.EVENT_RESTORE_LAYOUT = 'restore_layout' = Whenever the layout is being restored on this panel.  
+All of these internal event types pass nothing as its custom data except for the save and restore layout events.  The save layout event passes in an empty object that can be filled with whatever data you wish to save, and the restore layout event returns that same object for loading.  
+
+**handler**  
+Type: Function(panel, data)  
+The function callback to be called whenever this event has been triggered.  Parameters given are the panel (itself) and a custom data object passed through the trigger.  
+
+****
+## off(eventType, handler) ##
+    Unregisters an event on this panel.
+
+**eventType**  
+Type: String  
+The event type to unregister, case sensitive. If the parameter is omitted, all events on the panel will be removed.  
+
+**handler**  
+Type: Function(panel, data)  
+If supplied, will only remove an event that matches the given handler function.  
+
+****
+## trigger(eventType, data) ##
+    Manually triggers an event.  This will propagate to all panels and has the same functionality
+    as wcDocker.trigger().
+
+**eventType**  
+Type: String  
+The event type to trigger, case sensitive.  
+
+**data**  
+Type: Object  
+Any custom data object that will be passed into all receiving event handlers.  
