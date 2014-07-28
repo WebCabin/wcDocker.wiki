@@ -40,7 +40,8 @@ An optional parameter to cause a flashing effect on the window.
 ****
 ## pos(x, y) ##
     Gets, or Sets the desired starting position for the panel.  Note: Setting the
-    position only works during the creation callback of a new panel and only if it is floating.
+    position only works during the creation callback of a new panel and only if it
+    is floating.
 
 **x, y**  
 Type: Number  
@@ -48,8 +49,8 @@ The desired X and Y screen position (in a percentage value from 0-1) in which to
 
 ****
 ## size(x, y) ##
-    Sets the initial desired size of the panel.  Note: Setting the size will only work during
-    the creation callback of a new panel.
+    Sets the initial desired size of the panel.  Note: Setting the size will
+    only work during the creation callback of a new panel.
 
 **x, y**  
 Type: Number  
@@ -57,8 +58,9 @@ The desired X and Y size, in pixels, for the panel.
 
 ****
 ## minSize ##
-    Designates a minimum constraint size for this panel.  It is recommended that you minimize use of
-    this function except in extreme circumstances, as it can severely limit the users interaction.
+    Designates a minimum constraint size for this panel.  It is recommended
+    that you minimize use of this function except in extreme circumstances,
+    as it can severely limit the users interaction.
 
 **x, y**  
 Type: Number  
@@ -66,8 +68,9 @@ The minimum X and Y size, in pixels, for this panel.
 
 ****
 ## maxSize(x, y) ##
-    Designates a maximum constraint size for this panel.  It is recommended that you minimize use of
-    this function except in extreme circumstances, as it can severely limit the users interaction.
+    Designates a maximum constraint size for this panel.  It is recommended
+    that you minimize use of this function except in extreme circumstances,
+    as it can severely limit the users interaction.
 
 **x, y**  
 Type: Number  
@@ -75,7 +78,8 @@ The maximum X and Y size, in pixels, for this panel.
 
 ****
 ## scroll(x, y) ##
-    Either scrolls the panel to a given position, or retrieves the current scroll position.
+    Either scrolls the panel to a given position, or retrieves the current
+    scroll position.
 
 **x, y**  
 Type: Number  
@@ -92,8 +96,8 @@ Whether the layout can scroll in a direction.
 
 ****
 ## moveable(enabled) ##
-    Gets, or Sets the moveable status of the panel.  A non-moving panel appears with no title bar and no
-    panels can be docked relative to it.
+    Gets, or Sets the moveable status of the panel.  A non-moving panel appears
+    with no title bar and no panels can be docked relative to it.
 
 **enabled**  
 Type: Boolean  
@@ -146,8 +150,8 @@ If supplied, will only remove an event that matches the given handler function.
 
 ****
 ## trigger(eventType, data) ##
-    Manually triggers an event.  This will propagate to all panels and has the same functionality
-    as wcDocker.trigger().
+    Manually triggers an event.  This will propagate to all panels and has
+    the same functionality as wcDocker.trigger().
 
 **eventType**  
 Type: String  
