@@ -1,0 +1,49 @@
+wcLayout API
+============
+
+Handles the contents of a panel.
+
+****
+## new wcLayout($container, parent) ##
+    You should not be constructing these by hand, every panel should
+    construct their own.
+
+**$container**  
+Type: JQuery collection object  
+The container element for the layout.  
+
+**parent**  
+Type: wcPanel object  
+The panel that contains this layout.  
+
+****
+## addItem(item, x, y, w, h) ##
+    Adds a new DOM element into the layout.
+
+**item**  
+Type: DOM Element, JQuery collection object, or JQuery selector string  
+An element to insert into the layout.  
+
+**x, y**  
+Type: Number  
+An optional X and Y position to place the item in the layout's table grid.  If the parameters are not supplied, (0, 0) is used.  
+
+**w, h**  
+An optional width and height value that determine the number of table grid cells to merge together for this item.  If the parameters are not supplied, only one cell is used.  
+
+****
+## clear() ##
+    Clears the contents of the layout.
+
+****
+## showGrid(enabled) ##
+    Generally for debugging purposes, this will render dotted lines around
+    each layout grid cell to help visuallize the current configuration of cells.
+
+**enabled**  
+Type: Boolean  
+Whether the cell grid should be visible.  
+
+****
+## scene() ##
+    Retrieves the main scene DOM element used to contain the layout.
