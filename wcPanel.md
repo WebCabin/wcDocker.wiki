@@ -128,6 +128,7 @@ wcDocker.EVENT_ATTACHED       = 'attached' = When the panel has changed from a f
 wcDocker.EVENT_DETACHED       = 'detached' = When the panel has changed from a docked panel to a floating panel.  
 wcDocker.EVENT_MOVED          = 'moved' = Whenever the position of the panel has changed.  
 wcDocker.EVENT_RESIZED        = 'resized' = Whenever the size of the panel has changed.  
+wcDocker.EVENT_SCROLLED       = 'scrolled' = Whenever the contents of the panel has scrolled.
 wcDocker.EVENT_SAVE_LAYOUT    = 'save_layout' = Whenever the layout is being saved on this panel.  
 wcDocker.EVENT_RESTORE_LAYOUT = 'restore_layout' = Whenever the layout is being restored on this panel.  
 All of these internal event types pass nothing as its custom data except for the save and restore layout events.  The save layout event passes in an empty object that can be filled with whatever data you wish to save, and the restore layout event returns that same object for loading.  
