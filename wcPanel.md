@@ -5,7 +5,8 @@ The public interface for the docking panel, it contains a layout that can be fil
 
 ****
 ## new wcPanel(type) ##
-    You should not be constructing these by hand, instead use wcDocker.addPanel() for proper construction.
+    You should not be constructing these by hand, instead use wcDocker.addPanel()
+    for proper construction.
 
 **type**  
 Type: String  
@@ -29,7 +30,8 @@ If supplied, will assign a new title for this panel.
 
 ****
 ## focus(flash) ##
-    Brings this panel into focus by making its floating window top-most and activating its current tab item.
+    Brings this panel into focus by making its floating window top-most and
+    activating its current tab item.
 
 **flash**  
 Type: Boolean  
@@ -37,8 +39,8 @@ An optional parameter to cause a flashing effect on the window.
 
 ****
 ## pos(x, y) ##
-    Gets, or Sets the desired starting position for the panel.  Note: Setting the position only works
-    during the creation callback of a new panel and only if it is floating.
+    Gets, or Sets the desired starting position for the panel.  Note: Setting the
+    position only works during the creation callback of a new panel and only if it is floating.
 
 **x, y**  
 Type: Number  
