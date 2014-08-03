@@ -133,6 +133,7 @@ If supplied, will assign whether the panel can be closed.
 Type: String  
 The event type, case sensitive. Any type name can be used and triggered manually, however,
 the following event types are used internally and are defined by the following:  
+wcDocker.EVENT_UPDATED        = 'updated' = When the panel is updated internally (usually when it is resized).  
 wcDocker.EVENT_CLOSED         = 'closed' = When the panel has been closed and is about to be destroyed.  
 wcDocker.EVENT_ATTACHED       = 'attached' = When the panel has changed from a floating panel to a docked panel.  
 wcDocker.EVENT_DETACHED       = 'detached' = When the panel has changed from a docked panel to a floating panel.  
