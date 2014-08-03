@@ -87,9 +87,9 @@ If supplied, will assign a new X and Y scroll position for the panel.
 
 ****
 ## overflowVisible(visible) ##
-    Allows elements to draw beyond the bounds of the panel, good for popup menus and the like.
-    Note, enabling this feature will cause scrolling of the panel to be disabled.  If the
-    visibility is not supplied, will retrieve the current visibility instead.
+    Allows elements to draw beyond the bounds of the panel, good for popup menus and the
+    like. Note, enabling this feature will cause scrolling of the panel to be disabled.
+    If the visibility is not supplied, will retrieve the current visibility instead.
 
 **visible**  
 Type: Boolean
