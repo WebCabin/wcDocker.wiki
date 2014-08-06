@@ -45,5 +45,13 @@ Type: Boolean
 Whether the cell grid should be visible.  
 
 ****
+## gridSpacing(size) ##
+    Gets, or Sets the spacing size between layout grid cells.
+
+**size**  
+Type: Integer  
+If supplied, will assign a new spacing size.  
+
+****
 ## scene() ##
     Retrieves the main scene DOM element used to contain the layout.
