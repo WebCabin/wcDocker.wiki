@@ -46,7 +46,7 @@ Whether the cell grid should be visible.
 
 ****
 ## gridSpacing(size) ##
-**Version: Latest Source Only**  
+**Version: 1.0.1 (Beta)**  
 
     Gets, or Sets the spacing size between layout grid cells.
 
@@ -56,7 +56,7 @@ If supplied, will assign a new spacing size.
 
 ****
 ## gridAlternate(enabled) ##
-**Version: Latest Source Only**  
+**Version: 1.0.1 (Beta)**  
 
     Alternates the color of each row in the grid.
 
