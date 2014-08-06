@@ -46,11 +46,21 @@ Whether the cell grid should be visible.
 
 ****
 ## gridSpacing(size) ##
-    Version 1.0.1: Gets, or Sets the spacing size between layout grid cells.
+    Supported in Version 1.0.1 and greater
+    Gets, or Sets the spacing size between layout grid cells.
 
 **size**  
 Type: Integer  
 If supplied, will assign a new spacing size.  
+
+****
+## gridAlternate(enabled) ##
+    Supported in Version 1.0.1 and greater
+    Alternates the color of each row in the grid.
+
+**enabled**  
+Type: Boolean  
+If supplied, sets whether each row in the grid should alternate their color.
 
 ****
 ## scene() ##
