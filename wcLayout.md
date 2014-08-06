@@ -46,7 +46,7 @@ Whether the cell grid should be visible.
 
 ****
 ## gridSpacing(size) ##
-    Gets, or Sets the spacing size between layout grid cells.
+    Version 1.0.1: Gets, or Sets the spacing size between layout grid cells.
 
 **size**  
 Type: Integer  
