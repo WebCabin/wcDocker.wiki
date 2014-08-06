@@ -135,15 +135,16 @@ An array of objects that define each menu item in the format {name:String, callb
 
 ****
 ### save() ###
-    Saves the entire layout configuration and returns you a metadata object.
+    Saves the entire layout configuration and returns you a metadata string.
 
 ****
 ### restore(data) ###
-    Restores a previously saved layout configuration.  This will reconstruct all panels.
+    Restores a previously saved layout configuration.
+    This will reconstruct all panels.
 
 **data**  
-Type: Object  
-A metadata object previously retrieved from the save() function.  
+Type: String  
+A metadata string previously retrieved from the save() function.  
 
 ****
 ### clear() ###
