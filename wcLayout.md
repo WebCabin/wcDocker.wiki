@@ -35,10 +35,10 @@ An optional width and height value that determine the number of table grid cells
 ## item(x, y) ##
 **Version: 1.0.1 (Beta)**  
 
-    Retrieves the table data <td> element at a given grid position.
+    Retrieves the table data <td> element at a given grid position.  
 
-**x, y**
-The X and Y position of the table data element to retrieve.
+**x, y**  
+The X and Y position of the table data element to retrieve.  
 
 ****
 ## clear() ##
