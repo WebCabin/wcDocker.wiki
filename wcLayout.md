@@ -33,7 +33,7 @@ An optional width and height value that determine the number of table grid cells
 
 ****
 ## item(x, y) ##
-**Version: 1.0.1 (Beta)**  
+**Version: Beta**  
 
     Retrieves the table data <td> element at a given grid position.  
 
@@ -55,7 +55,7 @@ Whether the cell grid should be visible.
 
 ****
 ## gridSpacing(size) ##
-**Version: 1.0.1 (Beta)**  
+**Version: Beta**  
 
     Gets, or Sets the spacing size between layout grid cells.
 
@@ -65,7 +65,7 @@ If supplied, will assign a new spacing size.
 
 ****
 ## gridAlternate(enabled) ##
-**Version: 1.0.1 (Beta)**  
+**Version: Beta**  
 
     Alternates the color of each row in the grid.
 
