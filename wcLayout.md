@@ -32,6 +32,15 @@ An optional X and Y position to place the item in the layout's table grid.  If t
 An optional width and height value that determine the number of table grid cells to merge together for this item.  If the parameters are not supplied, only one cell is used.  
 
 ****
+## item(x, y) ##
+**Version: 1.0.1 (Beta)**  
+
+    Retrieves the table data <td> element at a given grid position.
+
+**x, y**
+The X and Y position of the table data element to retrieve.
+
+****
 ## clear() ##
     Clears the contents of the layout.
 
