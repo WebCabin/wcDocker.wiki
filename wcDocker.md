@@ -107,6 +107,34 @@ Type: String
 A string that matches a previously registered panel type, case sensitive.  
 
 ****
+## on(eventType, handler) ##
+**Version Beta**  
+
+    Registers the panel to receive an event.
+
+**eventType**  
+Type: String  
+The event type, case sensitive. Any type name can be used and triggered manually.  
+
+**handler**  
+Type: Function(data)  
+The function callback to be called whenever this event has been triggered.  The parameter given is the custom data object defined by the actual event being received.  
+
+****
+## off(eventType, handler) ##
+**Version Beta**  
+
+    Unregisters an event on this panel.
+
+**eventType**  
+Type: String  
+The event type to unregister, case sensitive. If the parameter is omitted, all events on the panel will be removed.  
+
+**handler**  
+Type: Function(panel, data)  
+If supplied, will only remove an event that matches the given handler function.  
+
+****
 ### trigger(eventName, data) ###
     Manually triggers an event on all panels.
 
