@@ -145,8 +145,8 @@ wcDocker.EVENT_RESTORE_LAYOUT = 'restore_layout' = Whenever the layout is being 
 All of these internal event types pass nothing as its custom data except for the save and restore layout events.  The save layout event passes in an empty object that can be filled with whatever data you wish to save, and the restore layout event returns that same object for loading.  
 
 **handler**  
-Type: Function(panel, data)  
-The function callback to be called whenever this event has been triggered.  Parameters given are the panel (itself) and a custom data object passed through the trigger.  
+Type: Function(data)  
+The function callback to be called whenever this event has been triggered.  'this' is the panel itself and the parameter given is the custom data object defined by the event type received.  
 
 ****
 ## off(eventType, handler) ##
