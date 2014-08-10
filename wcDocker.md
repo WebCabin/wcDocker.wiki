@@ -108,7 +108,7 @@ A string that matches a previously registered panel type, case sensitive.
 
 ****
 ## on(eventType, handler) ##
-**Version Beta**  
+**Version: Beta**  
 
     Registers the panel to receive an event.
 
@@ -118,11 +118,11 @@ The event type, case sensitive. Any type name can be used and triggered manually
 
 **handler**  
 Type: Function(data)  
-The function callback to be called whenever this event has been triggered.  The parameter given is the custom data object defined by the actual event being received.  
+The function callback to be called whenever this event has been triggered.  'this' is the docker itself and the parameter given is the custom data object defined by the actual event being received.  
 
 ****
 ## off(eventType, handler) ##
-**Version Beta**  
+**Version: Beta**  
 
     Unregisters an event on this panel.
 
