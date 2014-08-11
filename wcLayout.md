@@ -45,6 +45,22 @@ The X and Y position of the table data element to retrieve.
     Clears the contents of the layout.
 
 ****
+## startBatch() ##
+**Version: Beta**  
+
+    During large operations where many grid elements are created into the layout,
+    each addItem() call causes a reflow to happen, which could cause a large
+    pause in your application.  startBatch() will flag the layout to not generate,
+    the table anymore, once you are finished adding all your grid items, you may
+    then use finishBatch() to generate the finished table with only a single reflow.
+
+****
+## finishBatch() ##
+**Version: Beta**  
+
+    See startBatch().
+
+****
 ## showGrid(enabled) ##
     Generally for debugging purposes, this will render dotted lines around
     each layout grid cell to help visuallize the current configuration of cells.
