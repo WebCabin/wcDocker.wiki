@@ -49,10 +49,11 @@ The X and Y position of the table data element to retrieve.
 
     During large operations where many grid elements are created into the
     layout, each addItem() call causes a reflow to happen, which could cause a
-    large pause in your application.  startBatch() will flag the layout to not
-    generate, the table anymore, once you are finished adding all your grid
-    items, you may then use finishBatch() to generate the finished table with
-    only a single reflow.
+    large pause in your application.  startBatch() will flag the layout so that
+    the table is no longer re-generated during each addItem operation, once you
+    are finished adding items to the layout, you may then use finishBatch() to
+    generate the finished table resulting in only one reflow for the entire
+    operation.
 
 ****
 ## finishBatch() ##
