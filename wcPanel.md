@@ -38,7 +38,7 @@ Type: Boolean
 An optional parameter to cause a flashing effect on the window.  
 
 ****
-## addButton(name, className, text, tip, isToggle) ##
+## addButton(name, className, text, tip, isTogglable) ##
 **Version: Beta**  
 
     Creates a custom button that appears on the upper right of the panels title bar.
@@ -56,7 +56,7 @@ String: A text string to assign as the text of the button.  The button, by defau
 **tip**  
 String: A tooltip string for the button.  
 
-**isToggle**  
+**isTogglable**  
 Boolean: True to make the button a toggle button.  
 
 ****
@@ -67,6 +67,18 @@ Boolean: True to make the button a toggle button.
 
 **name**  
 String: The previously assigned name of the button to identify it.  
+
+****
+## buttonState(name, isToggled) ##
+**Version: Beta**  
+
+    Gets, or Sets the current state of a custom button added with addButton().
+
+**name**  
+String: The name identifier of the button.  
+
+**isToggled**  
+Boolean: An optional value to assign as the toggle state of the current button.
 
 ****
 ## pos(x, y) ##
@@ -176,7 +188,7 @@ wcDocker.EVENT_RESTORE_LAYOUT = 'layoutRestore' = Whenever the layout is being r
 All of these internal event types pass nothing as its custom data except for the save and restore layout events.  The save layout event passes in an empty object that can be filled with whatever data you wish to save, and the restore layout event returns that same object for loading.  
 
 **Version: Beta**  
-wcDocker.EVENT_BUTTON         = 'panelButton' = Whenever a custom button, added with wcPanel.addButton(), for the panel is pressed or toggled by the user, this event is triggered with a data object in the form {name:String, state:String}.  The name is the name identifier used as the first parameter of the addButton() function and the state is a string value matching either wcDocker.BUTTON_STATE_NORMAL or wcDocker.BUTTON_STATE_TOGGLED.
+wcDocker.EVENT_BUTTON         = 'panelButton' = Whenever a custom button, added with wcPanel.addButton(), for the panel is pressed or toggled by the user, this event is triggered with a data object in the form {name:String, isToggled:Boolean}.  The name is the name identifier used as the first parameter of the addButton() function and isToggled shows whether a toggle-able button is toggled.
 
 **handler**  
 Type: Function(data)  
