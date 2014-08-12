@@ -40,6 +40,7 @@ An optional parameter to cause a flashing effect on the window.
 ****
 ## addButton(name, className, text, tip, isToggle) ##
 **Version: Beta**  
+
     Creates a custom button that appears on the upper right of the panels title bar.
     You can catch press or toggle actions by catching the wcDocker.EVENT_BUTTON event.
 
@@ -61,6 +62,7 @@ Boolean: True to make the button a toggle button.
 ****
 ## removeButton(name) ##
 **Version: Beta**  
+
     Removes a previously added button, identified by its name.
 
 **name**  
