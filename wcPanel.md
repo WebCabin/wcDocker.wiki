@@ -174,7 +174,8 @@ wcDocker.EVENT_SCROLLED       = 'panelScrolled' = Whenever the contents of the p
 wcDocker.EVENT_SAVE_LAYOUT    = 'layoutSave' = Whenever the layout is being saved on this panel.  
 wcDocker.EVENT_RESTORE_LAYOUT = 'layoutRestore' = Whenever the layout is being restored on this panel.  
 All of these internal event types pass nothing as its custom data except for the save and restore layout events.  The save layout event passes in an empty object that can be filled with whatever data you wish to save, and the restore layout event returns that same object for loading.  
-**Version: Beta**
+
+**Version: Beta**  
 wcDocker.EVENT_BUTTON         = 'panelButton' = Whenever a custom button, added with wcPanel.addButton(), for the panel is pressed or toggled by the user, this event is triggered with a data object in the form {name:String, state:String}.  The name is the name identifier used as the first parameter of the addButton() function and the state is a string value matching either wcDocker.BUTTON_STATE_NORMAL or wcDocker.BUTTON_STATE_TOGGLED.
 
 **handler**  
