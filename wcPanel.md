@@ -38,6 +38,35 @@ Type: Boolean
 An optional parameter to cause a flashing effect on the window.  
 
 ****
+## addButton(name, className, text, tip, isToggle) ##
+**Version: Beta**  
+    Creates a custom button that appears on the upper right of the panels title bar.
+    You can catch press or toggle actions by catching the wcDocker.EVENT_BUTTON event.
+
+**name**  
+String: The custom name of the button, used to identify it.  
+
+**className**  
+String: A custom class name to apply to the button.  
+
+**text**  
+String: A text string to assign as the text of the button.  The button, by default, is only large enough to fit a single letter.  
+
+**tip**  
+String: A tooltip string for the button.  
+
+**isToggle**  
+Boolean: True to make the button a toggle button.  
+
+****
+## removeButton(name) ##
+**Version: Beta**  
+    Removes a previously added button, identified by its name.
+
+**name**  
+String: The previously assigned name of the button to identify it.  
+
+****
 ## pos(x, y) ##
     Gets, or Sets the desired starting position for the panel.  Note: Setting the
     position only works during the creation callback of a new panel and only if it
@@ -133,16 +162,18 @@ If supplied, will assign whether the panel can be closed.
 Type: String  
 The event type, case sensitive. Any type name can be used and triggered manually, however,
 the following event types are used internally and are defined by the following:  
-wcDocker.EVENT_UPDATED        = 'updated' = When the panel is updated internally (usually when it is resized).  
-wcDocker.EVENT_CLOSED         = 'closed' = When the panel has been closed and is about to be destroyed.  
-wcDocker.EVENT_ATTACHED       = 'attached' = When the panel has changed from a floating panel to a docked panel.  
-wcDocker.EVENT_DETACHED       = 'detached' = When the panel has changed from a docked panel to a floating panel.  
-wcDocker.EVENT_MOVED          = 'moved' = Whenever the position of the panel has changed.  
-wcDocker.EVENT_RESIZED        = 'resized' = Whenever the size of the panel has changed.  
-wcDocker.EVENT_SCROLLED       = 'scrolled' = Whenever the contents of the panel has scrolled.
-wcDocker.EVENT_SAVE_LAYOUT    = 'save_layout' = Whenever the layout is being saved on this panel.  
-wcDocker.EVENT_RESTORE_LAYOUT = 'restore_layout' = Whenever the layout is being restored on this panel.  
+wcDocker.EVENT_UPDATED        = 'panelUpdated' = When the panel is updated internally (usually when it is resized).  
+wcDocker.EVENT_CLOSED         = 'panelClosed' = When the panel has been closed and is about to be destroyed.  
+wcDocker.EVENT_ATTACHED       = 'panelAttached' = When the panel has changed from a floating panel to a docked panel.  
+wcDocker.EVENT_DETACHED       = 'panelDetached' = When the panel has changed from a docked panel to a floating panel.  
+wcDocker.EVENT_MOVED          = 'panelMoved' = Whenever the position of the panel has changed.  
+wcDocker.EVENT_RESIZED        = 'panelResized' = Whenever the size of the panel has changed.  
+wcDocker.EVENT_SCROLLED       = 'panelScrolled' = Whenever the contents of the panel has scrolled.
+wcDocker.EVENT_SAVE_LAYOUT    = 'layoutSave' = Whenever the layout is being saved on this panel.  
+wcDocker.EVENT_RESTORE_LAYOUT = 'layoutRestore' = Whenever the layout is being restored on this panel.  
 All of these internal event types pass nothing as its custom data except for the save and restore layout events.  The save layout event passes in an empty object that can be filled with whatever data you wish to save, and the restore layout event returns that same object for loading.  
+**Version: Beta**
+wcDocker.EVENT_BUTTON         = 'panelButton' = Whenever a custom button, added with wcPanel.addButton(), for the panel is pressed or toggled by the user, this event is triggered with a data object in the form {name:String, state:String}.  The name is the name identifier used as the first parameter of the addButton() function and the state is a string value matching either wcDocker.BUTTON_STATE_NORMAL or wcDocker.BUTTON_STATE_TOGGLED.
 
 **handler**  
 Type: Function(data)  
