@@ -147,7 +147,7 @@ Type: Object
 A custom data object to be passed in to all receiving event handlers.  
 
 ****
-### basicMenu(selector, itemList) ###
+### basicMenu(selector, itemList, includeDefault) ###
     A simplified method for creating a basic context menu.  If you wish to use a more
     complex context menu, you can use $.contextMenu library directly.
 
@@ -158,8 +158,13 @@ Type: String
 A JQuery selector string that defines which element(s) will have this context menu.  
 
 **itemList**  
-Type: Array->Object  
+Type: Object Array  
 An array of objects that define each menu item in the format {name:String, callback:Function(key,opts)}.
+
+**includeDefault**  
+**Version: Beta**  
+Type: Boolean  
+If true, will also include all the default context menu options supplied by the panel.  
 
 ****
 ### save() ###
