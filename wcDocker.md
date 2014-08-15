@@ -167,6 +167,13 @@ Type: Boolean
 If true, will also include all the default context menu options supplied by the panel.  
 
 ****
+### bypassMenu() ###
+**Version: Beta**  
+
+    You can use this during a mouse up event to cancel any context menu
+    that is about to appear.
+
+****
 ### save() ###
     Saves the entire layout configuration and returns you a metadata string.
 
