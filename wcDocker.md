@@ -4,7 +4,7 @@ wcDocker API
 The main window instance.  This manages all of the docking panels and user input. There should only be one instance of this, although it is not enforced.
 
 ****
-### new wcDocker(container) ###
+## new wcDocker(container) ##
     Constructs a new docker window.
 
 **container**  
@@ -12,7 +12,7 @@ Type: DOM Element
 The DOM element that acts as a container for the window.  This can either be in the form of a DOM element, a JQuery collection object, or a JQuery string selector.
 
 ****
-### registerPanelType(name, createFunc, isPrivate) ###
+## registerPanelType(name, createFunc, isPrivate) ##
     Registers a new panel type, all panels must be registered before use.
 
     Returns true on success, false on failure.
@@ -31,7 +31,7 @@ Default: false
 An optional parameter that allows you to mark a panel type as *private*, which means it will not show up in the panel list for users to create.
 
 ****
-### addPanel(typeName, location, allowGroup, parentPanel) ###
+## addPanel(typeName, location, allowGroup, parentPanel) ##
     Adds a new instance of a panel type to the window.
 
     Returns the newly created wcPanel object on success, false on failure.
@@ -59,7 +59,7 @@ Type: wcPanel object
 An optional parameter, if supplied, the new panel will be positioned relative to this parent panel.  
 
 ****
-### removePanel(panel) ###
+## removePanel(panel) ##
     Removes a panel from the window.
 
     Returns true on success, false on failure.
@@ -69,7 +69,7 @@ Type: wcPanel object
 The panel object to remove.  
 
 ****
-### movePanel(panel, location, allowGroup, parentPanel) ###
+## movePanel(panel, location, allowGroup, parentPanel) ##
     Moves an already created panel to a new docking position in the window.
 
     Returns true on success, false on failure.
@@ -97,7 +97,7 @@ Type: wcPanel object
 An optional parameter, if supplied, the panel will be positioned relative to this parent panel.  
 
 ****
-### findPanels(typeName) ###
+## findPanels(typeName) ##
     Searches the window for all panels of a given type.
 
     Returns an array of all wcPanel objects found.
@@ -135,7 +135,7 @@ Type: Function(panel, data)
 If supplied, will only remove an event that matches the given handler function.  
 
 ****
-### trigger(eventName, data) ###
+## trigger(eventName, data) ##
     Manually triggers an event on all panels.
 
 **eventName**  
@@ -147,7 +147,7 @@ Type: Object
 A custom data object to be passed in to all receiving event handlers.  
 
 ****
-### basicMenu(selector, itemList, includeDefault) ###
+## basicMenu(selector, itemList, includeDefault) ##
     A simplified method for creating a basic context menu.  If you wish to use a more
     complex context menu, you can use $.contextMenu library directly.
 
@@ -167,18 +167,18 @@ Type: Boolean
 If true, will also include all the default context menu options supplied by the panel.  
 
 ****
-### bypassMenu() ###
+## bypassMenu() ##
 **Version: Beta**  
 
     You can use this during a mouse up event to cancel any context menu
     that is about to appear.
 
 ****
-### save() ###
+## save() ##
     Saves the entire layout configuration and returns you a metadata string.
 
 ****
-### restore(data) ###
+## restore(data) ##
     Restores a previously saved layout configuration.
     This will reconstruct all panels.
 
@@ -187,6 +187,6 @@ Type: String
 A metadata string previously retrieved from the save() function.  
 
 ****
-### clear() ###
+## clear() ##
     Removes all panels from the window and leaves you with the central layout only.
 
