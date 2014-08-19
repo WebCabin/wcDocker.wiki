@@ -159,7 +159,7 @@ A JQuery selector string that defines which element(s) will have this context me
 
 **itemList**  
 Type: Object Array  
-An array of objects that define each menu item in the format {name:String, callback:Function(key,opts)}.
+An array of objects that define each menu item in the format {name:String, callback:Function(key,opts,panel)}.
 
 **includeDefault**  
 **Version: Beta**  
