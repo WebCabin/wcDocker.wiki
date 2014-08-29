@@ -174,25 +174,65 @@ If supplied, will assign whether the panel can be closed.
 
 **eventType**  
 Type: String  
-The event type, case sensitive. Any type name can be used and triggered manually, however,
-the following event types are used internally and are defined by the following:  
-wcDocker.EVENT_UPDATED        = 'panelUpdated' = When the panel is updated internally (usually when it is resized).  
-wcDocker.EVENT_CLOSED         = 'panelClosed' = When the panel has been closed and is about to be destroyed.  
-wcDocker.EVENT_ATTACHED       = 'panelAttached' = When the panel has changed from a floating panel to a docked panel.  
-wcDocker.EVENT_DETACHED       = 'panelDetached' = When the panel has changed from a docked panel to a floating panel.  
-wcDocker.EVENT_MOVED          = 'panelMoved' = Whenever the position of the panel has changed.  
-wcDocker.EVENT_RESIZED        = 'panelResized' = Whenever the size of the panel has changed.  
-wcDocker.EVENT_SCROLLED       = 'panelScrolled' = Whenever the contents of the panel has scrolled.  
-wcDocker.EVENT_SAVE_LAYOUT    = 'layoutSave' = Whenever the layout is being saved on this panel.  
-wcDocker.EVENT_RESTORE_LAYOUT = 'layoutRestore' = Whenever the layout is being restored on this panel.  
-All of these internal event types pass nothing as its custom data except for the save and restore layout events.  The save layout event passes in an empty object that can be filled with whatever data you wish to save, and the restore layout event returns that same object for loading.  
+The event type, case sensitive. Any type name can be used and triggered manually with an optional data object that is passed in as the first parameter to any receiver.  In addition to custom events, wcDocker also provides its own internal event types:  
+- **wcDocker.EVENT_UPDATED**  
+   - Internal Value: 'panelUpdated'  
+   - Data: None  
+   - When the panel is updated internally (usually when it is resized).  
+- **wcDocker.EVENT_CLOSED**  
+   - Internal Value: 'panelClosed'  
+   - Data: None  
+   - When the panel has been closed and is about to be destroyed.  
+- **wcDocker.EVENT_ATTACHED**  
+   - Internal Value: 'panelAttached'  
+   - Data: None  
+   - When the panel has changed from a floating panel to a docked panel.  
+- **wcDocker.EVENT_DETACHED**  
+   - Internal Value: 'panelDetached'  
+   - Data: None  
+   - When the panel has changed from a docked panel to a floating panel.  
+- **wcDocker.EVENT_MOVED**  
+   - Internal Value: 'panelMoved'  
+   - Data: None  
+   - Whenever the position of the panel has changed.  
+- **wcDocker.EVENT_RESIZED**  
+   - Internal Value: 'panelResized'  
+   - Data: None  
+   - Whenever the size of the panel has changed.  
+- **wcDocker.EVENT_SCROLLED**  
+   - Internal Value: 'panelScrolled'  
+   - Data: None  
+   - Whenever the contents of the panel has scrolled.  
+- **wcDocker.EVENT_SAVE_LAYOUT**  
+   - Internal Value: 'layoutSave'  
+   - Data: An empty object which can be assigned any options you wish to save for the given panel.  
+   - Whenever the layout is being saved on this panel.  
+- **wcDocker.EVENT_RESTORE_LAYOUT**  
+   - Internal Value: 'layoutRestore'  
+   - Data: An object that matches the previously saved data from wcDocker.EVENT_SAVE_LAYOUT.  
+   - Whenever the layout is being restored on this panel.  
 
 **Version: Beta**  
-wcDocker.EVENT_BUTTON         = 'panelButton' = Whenever a custom button, added with wcPanel.addButton(), for the panel is pressed or toggled by the user, this event is triggered with a data object in the form {name:String, isToggled:Boolean}.  The name is the name identifier used as the first parameter of the addButton() function and isToggled shows whether a toggle-able button is toggled.  
-wcDocker.EVENT_MOVE_STARTED   = 'panelMoveStarted' = When the position of the panel has started moving.  
-wcDocker.EVENT_MOVE_ENDED     = 'panelMoveEnded' = When the position of the panel has stopped moving.  
-wcDocker.EVENT_RESIZE_STARTED = 'panelResizeStarted' = Whenever the size of the panel has started changing.  
-wcDocker.EVENT_RESIZE_ENDED   = 'panelResizeEnded' = Whenever the size of the panel has stopped changing.  
+- **wcDocker.EVENT_BUTTON**  
+   - Interval Value: 'panelButton'  
+   - Data: None  
+   - Whenever a custom button, added with wcPanel.addButton(), for the panel is pressed or toggled by the user, this event is triggered with a data object in the form {name:String, isToggled:Boolean}.  The name is the name identifier used as the first parameter of the addButton() function and isToggled shows whether a toggle-able button is toggled.  
+- **wcDocker.EVENT_MOVE_STARTED**  
+   - Interval Value: 'panelMoveStarted'  
+   - Data: None  
+   - When the position of the panel has started moving.  
+- **wcDocker.EVENT_MOVE_ENDED**  
+   - Interval Value: 'panelMoveEnded'  
+   - Data: None  
+   - When the position of the panel has stopped moving.  
+- **wcDocker.EVENT_RESIZE_STARTED**  
+   - Interval Value: 'panelResizeStarted'  
+   - Data: None  
+   - Whenever the size of the panel has started changing.  
+- **wcDocker.EVENT_RESIZE_ENDED**  
+   - Interval Value: 'panelResizeEnded'  
+   - Data: None  
+   - Whenever the size of the panel has stopped changing.  
 
 **handler**  
 Type: Function(data)  
