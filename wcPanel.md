@@ -188,7 +188,7 @@ wcDocker.EVENT_RESTORE_LAYOUT = 'layoutRestore' = Whenever the layout is being r
 All of these internal event types pass nothing as its custom data except for the save and restore layout events.  The save layout event passes in an empty object that can be filled with whatever data you wish to save, and the restore layout event returns that same object for loading.  
 
 **Version: Beta**  
-wcDocker.EVENT_BUTTON         = 'panelButton' = Whenever a custom button, added with wcPanel.addButton(), for the panel is pressed or toggled by the user, this event is triggered with a data object in the form {name:String, isToggled:Boolean}.  The name is the name identifier used as the first parameter of the addButton() function and isToggled shows whether a toggle-able button is toggled.
+wcDocker.EVENT_BUTTON         = 'panelButton' = Whenever a custom button, added with wcPanel.addButton(), for the panel is pressed or toggled by the user, this event is triggered with a data object in the form {name:String, isToggled:Boolean}.  The name is the name identifier used as the first parameter of the addButton() function and isToggled shows whether a toggle-able button is toggled.  
 wcDocker.EVENT_MOVE_STARTED   = 'panelMoveStarted' = When the position of the panel has started moving.  
 wcDocker.EVENT_MOVE_ENDED     = 'panelMoveEnded' = When the position of the panel has stopped moving.  
 wcDocker.EVENT_RESIZE_STARTED = 'panelResizeStarted' = Whenever the size of the panel has started changing.  
