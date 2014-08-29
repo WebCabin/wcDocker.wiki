@@ -4,12 +4,21 @@ wcDocker API
 The main window instance.  This manages all of the docking panels and user input. There should only be one instance of this, although it is not enforced.
 
 ****
-## new wcDocker(container) ##
+## new wcDocker(container, options) ##
     Constructs a new docker window.
 
 **container**  
 Type: DOM Element  
 The DOM element that acts as a container for the window.  This can either be in the form of a DOM element, a JQuery collection object, or a JQuery string selector.
+
+**options**  
+**Version: Beta**  
+Type: Object  
+An optional object that can define any options you wish to initialize the the docker with.  Supported options are:  
+- **allowContextMenu**  
+    Type: Boolean  
+    Default: True  
+    Whether to allow the built in context menu system.  
 
 ****
 ## registerPanelType(name, createFunc, isPrivate) ##
