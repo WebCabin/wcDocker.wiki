@@ -120,6 +120,30 @@ Type: Number
 The maximum X and Y size, in pixels, for this panel.  
 
 ****
+## icon(icon) ##
+    Sets the icon to use with the panel, shown in the panels tab widget as
+    well as the context menu item when adding a new instance of the panel.
+    Note: It is recommended that you supply the icon as an options parameter
+    on wcDocker.registerPanelType() function instead of using this function
+    directly.
+
+**icon**  
+Type: String  
+A CSS class name that defines the icon to display.  
+
+****
+## faicon(icon) ##
+    An alternative to the normal css icon, this uses the Font Awesome
+    [http://fortawesome.github.io/Font-Awesome/](http://fortawesome.github.io/Font-Awesome/) library.
+    Note: It is recommended that you supply the faicon as an options parameter
+    on wcDocker.registerPanelType() function instead of using this function
+    directly.
+
+**icon**  
+Type: String  
+The name of the icon defined by Font Awesome's library.  
+
+****
 ## scroll(x, y) ##
     Either scrolls the panel to a given position, or retrieves the current
     scroll position.
