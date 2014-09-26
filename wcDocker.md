@@ -21,7 +21,7 @@ An optional object that can define any options you wish to initialize the the do
     Whether to allow the built in context menu system.  
 
 ****
-## registerPanelType(name, createFunc, isPrivate) ##
+## registerPanelType(name, optionsOrCallback) ##
     Registers a new panel type, all panels must be registered before use.
 
     Returns true on success, false on failure.
@@ -30,14 +30,30 @@ An optional object that can define any options you wish to initialize the the do
 Type: String  
 The type name, case sensitive and must be unique.  
 
-**createFunc**  
-Type: Function(panel)  
-A function to be called whenever an instance of this panel type is created.  **panel** is the newly created panel object.  This function is also called using the 'new' operator and stored as a member of the panel, in the case that the function is actually a class object.
+**optionsOrCallback**  
+**Version: Beta**  
+Type: Object or Function(panel)  
+A function or object constructor, or an options object that contains one along with other parameters.  Supported options are:  
+- **icon**  
+    Type: String  
+    Default: ""  
+    A CSS class name to draw an icon in the panels tab widget.  
+- **faicon**  
+    Type: String  
+    Default: ""  
+    An icon name using the Font-Awesome [http://fortawesome.github.io/Font-Awesome/](http://fortawesome.github.io/Font-Awesome/) library.  You must download and link to the library's css file to use them.  
+- **isPrivate**  
+    Type: Boolean  
+    Default: false  
+    If true, the user will not be able to create this panel type  
+- **onCreate**  
+    Type: Function(panel)  
+    A function or an object constructor that is called on panel creation.  The supplied parameter **panel** is the newly created panel.  This function is called using the 'new' operator and stored as a member of the panel, in the case that the function is actually a class object.
 
 **isPrivate**  
 Type: Boolean  
 Default: false
-An optional parameter that allows you to mark a panel type as *private*, which means it will not show up in the panel list for users to create.
+This parameter remains for legacy purposes, recommended that you use an options object from the previous parameter and use the **isPrivate** option instead.
 
 ****
 ## addPanel(typeName, location, allowGroup, parentPanel) ##
