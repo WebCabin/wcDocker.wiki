@@ -52,8 +52,8 @@ A function or object constructor, or an options object that contains one along w
 
 **isPrivate**  
 Type: Boolean  
-Default: false
-This parameter remains for legacy purposes, recommended that you use an options object from the previous parameter and use the **isPrivate** option instead.
+Default: false  
+This parameter remains for legacy purposes, recommended that you use an options object from the previous parameter and use the **isPrivate** option instead.  
 
 ****
 ## addPanel(typeName, location, allowGroup, parentPanel) ##
