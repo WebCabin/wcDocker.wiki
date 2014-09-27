@@ -38,26 +38,29 @@ Type: Boolean
 An optional parameter to cause a flashing effect on the window.  
 
 ****
-## addButton(name, className, text, tip, isTogglable) ##
+## addButton(name, className, text, tip, isTogglable, toggleClassName) ##
 **Version: Beta**  
 
     Creates a custom button that appears on the upper right of the panels title bar.
-    You can catch press or toggle actions by catching the wcDocker.EVENT_BUTTON event.
+    You can respond to press or toggle actions by catching the wcDocker.EVENT_BUTTON event.
 
 **name**  
 String: The custom name of the button, used to identify it.  
 
 **className**  
-String: A custom class name to apply to the button.  
+String: A custom class name to apply to the button.  Usually to define a custom icon for display  
 
 **text**  
-String: A text string to assign as the text of the button.  The button, by default, is only large enough to fit a single letter.  
+String: In the case that the button icon does not display, you can associate a small (usually a single letter) text to appear in the button instead.  
 
 **tip**  
 String: A tooltip string for the button.  
 
 **isTogglable**  
 Boolean: True to make the button a toggle button.  
+
+**toggleClassName**  
+String: An optional class name to be applied to the button when it is toggled, the original class name will be removed and replaced with this one. Good for having a different icon when the button is toggled.  
 
 ****
 ## removeButton(name) ##
