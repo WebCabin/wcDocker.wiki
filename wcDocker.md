@@ -172,7 +172,7 @@ Type: Object
 A custom data object to be passed in to all receiving event handlers.  
 
 ****
-## basicMenu(selector, itemList, includeDefault) ##
+## basicMenu(selector, itemListOrBuildFunc, includeDefault) ##
     A simplified method for creating a basic context menu.  If you wish to use a more
     complex context menu, you can use $.contextMenu library directly.
 
@@ -182,9 +182,10 @@ See http://medialize.github.io/jQuery-contextMenu/docs.html for more information
 Type: String  
 A JQuery selector string that defines which element(s) will have this context menu.  
 
-**itemList**  
-Type: Object Array  
-An array of objects that define each menu item in the format {name:String, callback:Function(key,opts,panel)}.
+**itemListOrBuildFunc**  
+**Version: Beta**  
+Type: Object Array or Function($trigger, event)  
+An array of objects that define each menu item in the format {name:String, [icon:String], [faicon:String], callback:Function(key,opts,panel)}, or a function that generates and returns this structure dynamically.  The function passes in two parameters, the element that triggered the menu and the event object defined by the context menu system (JQuery ContextMenu).  
 
 **includeDefault**  
 **Version: Beta**  
