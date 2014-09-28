@@ -32,7 +32,7 @@ An optional width and height value that determine the number of table grid cells
 
 ****
 ## item(x, y) ##
-**Version: Beta**  
+**Version: 2.0.0**  
 
     Retrieves the table data <td> element at a given grid position.  
 
@@ -45,7 +45,7 @@ The X and Y position of the table data element to retrieve.
 
 ****
 ## startBatch() ##
-**Version: Beta**  
+**Version: 2.0.0**  
 
     During large operations where many grid elements are created into the
     layout, each addItem() call causes a reflow to happen, which could cause a
@@ -57,7 +57,7 @@ The X and Y position of the table data element to retrieve.
 
 ****
 ## finishBatch() ##
-**Version: Beta**  
+**Version: 2.0.0**  
 
     See startBatch().
 
@@ -72,7 +72,7 @@ Whether the cell grid should be visible.
 
 ****
 ## gridSpacing(size) ##
-**Version: Beta**  
+**Version: 2.0.0**  
 
     Gets, or Sets the spacing size between layout grid cells.
 
@@ -82,7 +82,7 @@ If supplied, will assign a new spacing size.
 
 ****
 ## gridAlternate(enabled) ##
-**Version: Beta**  
+**Version: 2.0.0**  
 
     Alternates the color of each row in the grid.
 

@@ -12,7 +12,7 @@ Type: DOM Element
 The DOM element that acts as a container for the window.  This can either be in the form of a DOM element, a JQuery collection object, or a JQuery string selector.
 
 **options**  
-**Version: Beta**  
+**Version: 2.0.0**  
 Type: Object  
 An optional object that can define any options you wish to initialize the the docker with.  Supported options are:  
 - **allowContextMenu**  
@@ -31,7 +31,7 @@ Type: String
 The type name, case sensitive and must be unique.  
 
 **optionsOrCallback**  
-**Version: Beta**  
+**Version: 2.0.0**  
 Type: Object or Function(panel)  
 A function or object constructor, or an options object that contains one along with other parameters.  Supported options are:  
 - **icon**  
@@ -133,7 +133,7 @@ A string that matches a previously registered panel type, case sensitive.
 
 ****
 ## on(eventType, handler) ##
-**Version: Beta**  
+**Version: 2.0.0**  
 
     Registers the panel to receive an event.
 
@@ -147,7 +147,7 @@ The function callback to be called whenever this event has been triggered.  'thi
 
 ****
 ## off(eventType, handler) ##
-**Version: Beta**  
+**Version: 2.0.0**  
 
     Unregisters an event on this panel.
 
@@ -183,18 +183,18 @@ Type: String
 A JQuery selector string that defines which element(s) will have this context menu.  
 
 **itemListOrBuildFunc**  
-**Version: Beta**  
+**Version: 2.0.0**  
 Type: Object Array or Function($trigger, event)  
 An array of objects that define each menu item in the format {name:String, [icon:String], [faicon:String], callback:Function(key,opts,panel)}, or a function that generates and returns this structure dynamically.  The function passes in two parameters, the element that triggered the menu and the event object defined by the context menu system (JQuery ContextMenu).  
 
 **includeDefault**  
-**Version: Beta**  
+**Version: 2.0.0**  
 Type: Boolean  
 If true, will also include all the default context menu options supplied by the panel.  
 
 ****
 ## bypassMenu() ##
-**Version: Beta**  
+**Version: 2.0.0**  
 
     You can use this during a mouse up event to cancel any context menu
     that is about to appear.

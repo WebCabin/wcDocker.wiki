@@ -39,7 +39,7 @@ An optional parameter to cause a flashing effect on the window.
 
 ****
 ## addButton(name, className, text, tip, isTogglable, toggleClassName) ##
-**Version: Beta**  
+**Version: 2.0.0**  
 
     Creates a custom button that appears on the upper right of the panels title bar.
     You can respond to press or toggle actions by catching the wcDocker.EVENT_BUTTON event.
@@ -64,7 +64,7 @@ String: An optional class name to be applied to the button when it is toggled, t
 
 ****
 ## removeButton(name) ##
-**Version: Beta**  
+**Version: 2.0.0**  
 
     Removes a previously added button, identified by its name.
 
@@ -73,7 +73,7 @@ String: The previously assigned name of the button to identify it.
 
 ****
 ## buttonState(name, isToggled) ##
-**Version: Beta**  
+**Version: 2.0.0**  
 
     Gets, or Sets the current state of a custom button added with addButton().
 
@@ -239,7 +239,7 @@ The event type, case sensitive. Any type name can be used and triggered manually
    - Data: An object that matches the previously saved data from wcDocker.EVENT_SAVE_LAYOUT.  
    - Whenever the layout is being restored on this panel.  
 
-**Version: Beta**  
+**Version: 2.0.0**  
 - **wcDocker.EVENT_BUTTON**  
    - Interval Value: 'panelButton'  
    - Data: None  
