@@ -8,7 +8,7 @@ The main window instance.  This manages all of the docking panels and user input
     Constructs a new docker window.
 
 **container**  
-Type: DOM Element  
+Type: DOM Element or JQuery Selector  
 The DOM element that acts as a container for the window.  This can either be in the form of a DOM element, a JQuery collection object, or a JQuery string selector.
 
 **options**  
