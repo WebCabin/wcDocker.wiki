@@ -38,6 +38,11 @@ Type: Boolean
 An optional parameter to cause a flashing effect on the window.  
 
 ****
+## isVisible() ##
+**Version: Trunk**  
+    Retrieves whether the panel is currently visible in its frame.
+
+****
 ## addButton(name, className, text, tip, isTogglable, toggleClassName) ##
 **Version: 2.0.0**  
 
