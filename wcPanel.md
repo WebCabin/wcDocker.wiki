@@ -246,25 +246,47 @@ The event type, case sensitive. Any type name can be used and triggered manually
 
 **Version: 2.0.0**  
 - **wcDocker.EVENT_BUTTON**  
-   - Interval Value: 'panelButton'  
+   - Internal Value: 'panelButton'  
    - Data: None  
    - Whenever a custom button, added with wcPanel.addButton(), for the panel is pressed or toggled by the user, this event is triggered with a data object in the form {name:String, isToggled:Boolean}.  The name is the name identifier used as the first parameter of the addButton() function and isToggled shows whether a toggle-able button is toggled.  
 - **wcDocker.EVENT_MOVE_STARTED**  
-   - Interval Value: 'panelMoveStarted'  
+   - Internal Value: 'panelMoveStarted'  
    - Data: None  
    - When the position of the panel has started moving.  
 - **wcDocker.EVENT_MOVE_ENDED**  
-   - Interval Value: 'panelMoveEnded'  
+   - Internal Value: 'panelMoveEnded'  
    - Data: None  
    - When the position of the panel has stopped moving.  
 - **wcDocker.EVENT_RESIZE_STARTED**  
-   - Interval Value: 'panelResizeStarted'  
+   - Internal Value: 'panelResizeStarted'  
    - Data: None  
    - Whenever the size of the panel has started changing.  
 - **wcDocker.EVENT_RESIZE_ENDED**  
-   - Interval Value: 'panelResizeEnded'  
+   - Internal Value: 'panelResizeEnded'  
    - Data: None  
    - Whenever the size of the panel has stopped changing.  
+
+**Version: Trunk**  
+- **wcDocker.EVENT_VISIBILITY_CHANGED**  
+   - Internal Value: 'panelVisibilityChanged'  
+   - Data: None  
+   - Whenever the panel becomes visible or invisible to the user (via tab change).  See wcPanel.isVisible().  
+- **wcDocker.EVENT_BEGIN_DOCK**  
+   - Internal Value: 'panelBeginDock'  
+   - Data: None  
+   - Triggered when the user begins moving a panel via drag-drop.  
+- **wcDocker.EVENT_END_DOCK**  
+   - Internal Value: 'panelEndDock'  
+   - Data: None  
+   - Triggered when the user releases the moving panel to a location.  
+- **wcDocker.EVENT_GAIN_FOCUS**  
+   - Internal Value: 'panelGainFocus'  
+   - Data: None  
+   - Triggered whenever the user clicks on the panel to bring it into focus.  
+- **wcDocker.EVENT_LOST_FOCUS**  
+   - Internal Value: 'panelLostFocus'  
+   - Data: None  
+   - Triggered whenever a currently in-focus panel loses its focus.  
 
 **handler**  
 Type: Function(data)  
