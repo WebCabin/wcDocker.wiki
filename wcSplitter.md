@@ -1,6 +1,6 @@
 wcSplitter API
 ==============
-**Version: Trunk**  
+**Version: 2.1.0**  
 
 The public interface for the panel splitter, separating two halves of the area by a moveable splitter bar.
 

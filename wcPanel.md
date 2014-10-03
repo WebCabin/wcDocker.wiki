@@ -39,7 +39,7 @@ An optional parameter to cause a flashing effect on the window.
 
 ****
 ## isVisible() ##
-**Version: Trunk**  
+**Version: 2.1.0**  
     Retrieves whether the panel is currently visible in its frame.
 
 ****
@@ -266,7 +266,7 @@ The event type, case sensitive. Any type name can be used and triggered manually
    - Data: None  
    - Whenever the size of the panel has stopped changing.  
 
-**Version: Trunk**  
+**Version: 2.1.0**  
 - **wcDocker.EVENT_VISIBILITY_CHANGED**  
    - Internal Value: 'panelVisibilityChanged'  
    - Data: None  
