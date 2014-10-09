@@ -247,7 +247,7 @@ The event type, case sensitive. Any type name can be used and triggered manually
 **Version: 2.0.0**  
 - **wcDocker.EVENT_BUTTON**  
    - Internal Value: 'panelButton'  
-   - Data: None  
+   - Data: {name: String, isToggled: Boolean}  
    - Whenever a custom button, added with wcPanel.addButton(), for the panel is pressed or toggled by the user, this event is triggered with a data object in the form {name:String, isToggled:Boolean}.  The name is the name identifier used as the first parameter of the addButton() function and isToggled shows whether a toggle-able button is toggled.  
 - **wcDocker.EVENT_MOVE_STARTED**  
    - Internal Value: 'panelMoveStarted'  
