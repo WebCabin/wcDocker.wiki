@@ -1,11 +1,11 @@
-wcCustomTabs API
-================
+wcTabFrame API
+==============
 **Version: Trunk**  
 
 This is a tabbed document designed to follow the style of docker and its current theme system, for use inside a panel layout.  Each tab is accompanied by its own tab content area that is a wcLayout.  It supports tab re-ordering and removal, but does not allow the tab to be dragged and docked elsewhere.
 
 ****
-## new wcCustomTabs(container, parent) ##
+## new wcTabFrame(container, parent) ##
     The constructor to create the tabbed area.  The container element given
     determines the size and placement of the entire tabbed area including
     individual tabs as well as their content areas.
