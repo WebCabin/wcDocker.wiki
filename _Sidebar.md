@@ -3,4 +3,4 @@
 [wcPanel](https://github.com/WebCabin/wcDocker/wiki/wcPanel)  
 [wcLayout](https://github.com/WebCabin/wcDocker/wiki/wcLayout)  
 [wcSplitter](https://github.com/WebCabin/wcDocker/wiki/wcSplitter)  
-[wcCustomTabs](http://github.com/WebCabin/wcDocker/wiki/wcCustomTabs)  
+[wcTabFrame](http://github.com/WebCabin/wcDocker/wiki/wcTabFrame)  
