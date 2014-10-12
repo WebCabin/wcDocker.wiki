@@ -18,7 +18,8 @@ The type name of the panel, pre-registered using wcDocker.registerPanelType().
 
 ****
 ## title(title) ##
-    Gets, or Sets the displayed title for this panel.
+    Gets, or Sets the displayed title for this panel.  If false is
+    passed in, the title bar and all tabs will be removed from the panel.
 
 **title**  
 Type: String  
