@@ -75,6 +75,9 @@ wcDocker.DOCK_BOTTOM = "bottom" = Positions on the bottom of the central or pare
 wcDocker.DOCK_LEFT = "left" = Positions on the left of the central or parent panel.  
 wcDocker.DOCK_RIGHT = "top" = Positions on the right of the central or parent panel.  
 
+**Version: Trunk**  
+wcDocker.DOCK_MODAL = "modal" = Positions as a floating window and blocks input from all other windows until it is closed.  
+
 **allowGroup**  
 Type: Boolean  
 Whether the new panel should be combined with the parent panel or nearest panel at a given location as another tabbed item.  
