@@ -49,6 +49,10 @@ A function or object constructor, or an options object that contains one along w
 - **onCreate**  
     Type: Function(panel)  
     A function or an object constructor that is called on panel creation.  The supplied parameter **panel** is the newly created panel.  This function is called using the 'new' operator and stored as a member of the panel, in the case that the function is actually a class object.
+- **options**  
+    Type: Object  
+    A custom options value to be passed into the new panel constructor or creation function as the second parameter.  
+
 
 **isPrivate**  
 Type: Boolean  
@@ -56,7 +60,7 @@ Default: false
 This parameter remains for legacy purposes, recommended that you use an options object from the previous parameter and use the **isPrivate** option instead.  
 
 ****
-## addPanel(typeName, location, allowGroup, parentPanel) ##
+## addPanel(typeName, location, targetPanel, rect) ##
     Adds a new instance of a panel type to the window.
 
     Returns the newly created wcPanel object on success, false on failure.
@@ -70,21 +74,29 @@ Type: String
 An enumerated string value that determines where the new panel should be positioned.  
 The following values are supported:  
 wcDocker.DOCK_FLOAT = "float" = Positions as a floating window.  
-wcDocker.DOCK_TOP = "top" = Positions on top of the central or parent panel.  
-wcDocker.DOCK_BOTTOM = "bottom" = Positions on the bottom of the central or parent panel.  
-wcDocker.DOCK_LEFT = "left" = Positions on the left of the central or parent panel.  
-wcDocker.DOCK_RIGHT = "top" = Positions on the right of the central or parent panel.  
+wcDocker.DOCK_TOP = "top" = Positions on top of the full window or relative to the target panel.  
+wcDocker.DOCK_BOTTOM = "bottom" = Positions on the bottom of the full window or relative to the target panel.  
+wcDocker.DOCK_LEFT = "left" = Positions on the left of the full window or relative to the target panel.  
+wcDocker.DOCK_RIGHT = "top" = Positions on the right of the full window or relative to the target panel.  
 
 **Version: Trunk**  
-wcDocker.DOCK_MODAL = "modal" = Positions as a floating window and blocks input from all other windows until it is closed.  
+wcDocker.DOCK_MODAL = "modal" = Positions as a floating window and blocks all access to panels beneath until it has been closed.  
+wcDocker.DOCK_STACKED = "stacked" = Merges the new panel with an existing target panel as a new tab item.  
 
 **allowGroup**  
+**Version: < 2.0.0**  
 Type: Boolean  
+Note: This is now a removed parameter, replaced with wcDocker.DOCK_STACKED docking location.  
 Whether the new panel should be combined with the parent panel or nearest panel at a given location as another tabbed item.  
 
-**parentPanel**  
+**targetPanel**  
 Type: wcPanel object  
-An optional parameter, if supplied, the new panel will be positioned relative to this parent panel.  
+An optional parameter, if supplied, the new panel will be positioned relative to this target panel.  
+
+**rect**  
+**Version: Trunk**  
+Type: Object  
+An optional rectangle object with the parameters x, y, w, h that give you better control over the position and size of the new panel.  x and y parameters are optional, and only work when the panel is floating.  w and h values are width and height of the panel in pixels, any value less than zero will be ignored.
 
 ****
 ## removePanel(panel) ##
@@ -97,7 +109,7 @@ Type: wcPanel object
 The panel object to remove.  
 
 ****
-## movePanel(panel, location, allowGroup, parentPanel) ##
+## movePanel(panel, location, targetPanel, rect) ##
     Moves an already created panel to a new docking position in the window.
 
     Returns true on success, false on failure.
@@ -109,20 +121,22 @@ The panel object to move.
 **location**  
 Type: String  
 An enumerated string value that determines where the panel should be positioned.  
-The following values are supported:  
-wcDocker.DOCK_FLOAT = "float" = Positions as a floating window.  
-wcDocker.DOCK_TOP = "top" = Positions on top of the central or parent panel.  
-wcDocker.DOCK_BOTTOM = "bottom" = Positions on the bottom of the central or parent panel.  
-wcDocker.DOCK_LEFT = "left" = Positions on the left of the central or parent panel.  
-wcDocker.DOCK_RIGHT = "top" = Positions on the right of the central or parent panel.  
+See wcDocker.addPanel() for more information on valid locations.  
 
 **allowGroup**  
+**Version: < 2.0.0**  
 Type: Boolean  
+Note: This is now a removed parameter, replaced with wcDocker.DOCK_STACKED docking location.  
 Whether the panel should be combined with the parent panel or nearest panel at a given location as another tabbed item.  
 
-**parentPanel**  
+**targetPanel**  
 Type: wcPanel object  
-An optional parameter, if supplied, the panel will be positioned relative to this parent panel.  
+An optional parameter, if supplied, the panel will be positioned relative to this target panel.  
+
+**rect**  
+**Version: Trunk**  
+Type: Object  
+An optional rectangle object with the parameters x, y, w, h that give you better control over the position and size of the moved panel.  x and y parameters are optional, and only work when the panel is floating.  w and h values are width and height of the panel in pixels, any value less than zero will be ignored.  
 
 ****
 ## findPanels(typeName) ##
