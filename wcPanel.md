@@ -202,6 +202,7 @@ If supplied, will assign whether the panel can be closed.
     Closes the panel, this can be done even if closeable is not enabled.
 
 ****
+<a name="on"></a>
 ## on(eventType, handler) ##
     Registers the panel to receive an event.
 
