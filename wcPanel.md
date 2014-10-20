@@ -4,6 +4,7 @@ wcPanel API
 The public interface for the docking panel, it contains a layout that can be filled with custom elements and a number of convenience functions for use.
 
 ****
+<a name="wcPanel"></a>
 ## new wcPanel(type) ##
     You should not be constructing these by hand, instead use wcDocker.addPanel()
     for proper construction.
@@ -13,10 +14,12 @@ Type: String
 The type name of the panel, pre-registered using wcDocker.registerPanelType().
 
 ****
+<a name="docker"></a>
 ## docker() ##
     Provides access to the main wcDocker object.
 
 ****
+<a name="title"></a>
 ## title(title) ##
     Gets, or Sets the displayed title for this panel.  If false is
     passed in, the title bar and all tabs will be removed from the panel.
@@ -26,10 +29,12 @@ Type: String
 If supplied, will assign a new title for this panel.  
 
 ****
+<a name="layout"></a>
 ## layout() ##
     Provides access to the internal wcLayout object.
 
 ****
+<a name="focus"></a>
 ## focus(flash) ##
     Brings this panel into focus by making its floating window top-most and
     activating its current tab item.
@@ -39,11 +44,13 @@ Type: Boolean
 An optional parameter to cause a flashing effect on the window.  
 
 ****
+<a name="isVisible"></a>
 ## isVisible() ##
 **Version: 2.1.0**  
     Retrieves whether the panel is currently visible in its frame.
 
 ****
+<a name="addButton"></a>
 ## addButton(name, className, text, tip, isTogglable, toggleClassName) ##
 **Version: 2.0.0**  
 
@@ -69,6 +76,7 @@ Boolean: True to make the button a toggle button.
 String: An optional class name to be applied to the button when it is toggled, the original class name will be removed and replaced with this one. Good for having a different icon when the button is toggled. Font Awesome icons can also be used here, see **className**.  
 
 ****
+<a name="removeButton"></a>
 ## removeButton(name) ##
 **Version: 2.0.0**  
 
@@ -78,6 +86,7 @@ String: An optional class name to be applied to the button when it is toggled, t
 String: The previously assigned name of the button to identify it.  
 
 ****
+<a name="buttonState"></a>
 ## buttonState(name, isToggled) ##
 **Version: 2.0.0**  
 
@@ -90,6 +99,7 @@ String: The name identifier of the button.
 Boolean: An optional value to assign as the toggle state of the current button.
 
 ****
+<a name="pos"></a>
 ## pos(x, y) ##
     Gets, or Sets the desired starting position for the panel.  Note: Setting the
     position only works during the creation callback of a new panel and only if it
@@ -100,6 +110,7 @@ Type: Number
 The desired X and Y screen position (in a percentage value from 0-1) in which to center the floating panel.
 
 ****
+<a name="size"></a>
 ## size(x, y) ##
     Sets the initial desired size of the panel.  Note: Setting the size will
     only work during the creation callback of a new panel.
@@ -109,6 +120,7 @@ Type: Number
 The desired X and Y size, in pixels, for the panel.  
 
 ****
+<a name="minSize"></a>
 ## minSize ##
     Designates a minimum constraint size for this panel.  It is recommended
     that you minimize use of this function except in extreme circumstances,
@@ -119,6 +131,7 @@ Type: Number
 The minimum X and Y size, in pixels, for this panel.  
 
 ****
+<a name="maxSize"></a>
 ## maxSize(x, y) ##
     Designates a maximum constraint size for this panel.  It is recommended
     that you minimize use of this function except in extreme circumstances,
@@ -129,6 +142,7 @@ Type: Number
 The maximum X and Y size, in pixels, for this panel.  
 
 ****
+<a name="icon"></a>
 ## icon(icon) ##
     Sets the icon to use with the panel, shown in the panels tab widget as
     well as the context menu item when adding a new instance of the panel.
@@ -141,6 +155,7 @@ Type: String
 A CSS class name that defines the icon to display.  
 
 ****
+<a name="faicon"></a>
 ## faicon(icon) ##
     An alternative to the normal css icon, this uses the Font Awesome
     [http://fortawesome.github.io/Font-Awesome/](http://fortawesome.github.io/Font-Awesome/) library.
@@ -153,6 +168,7 @@ Type: String
 The name of the icon defined by Font Awesome's library.  
 
 ****
+<a name="scroll"></a>
 ## scroll(x, y) ##
     Either scrolls the panel to a given position, or retrieves the current
     scroll position.
@@ -162,6 +178,7 @@ Type: Number
 If supplied, will assign a new X and Y scroll position for the panel.  
 
 ****
+<a name="overflowVisible"></a>
 ## overflowVisible(visible) ##
     Allows elements to draw beyond the bounds of the panel, good for popup menus and the
     like. Note, enabling this feature will cause scrolling of the panel to be disabled.
@@ -172,6 +189,7 @@ Type: Boolean
 If supplied, will assign the overflow visibility.
 
 ****
+<a name="scrollable"></a>
 ## scrollable(x, y) ##
     Designates whether the inner layout can show its scroll bars (if needed).
     By default, x and y scroll is enabled.
@@ -181,6 +199,7 @@ Type: Boolean
 Whether the layout can scroll in a direction.  
 
 ****
+<a name="moveable"></a>
 ## moveable(enabled) ##
     Gets, or Sets the moveable status of the panel.  A non-moving panel appears
     with no title bar and no panels can be docked relative to it.
@@ -190,6 +209,7 @@ Type: Boolean
 If supplied, will assign whether the panel can be moved.  
 
 ****
+<a name="closeable"></a>
 ## closeable(enabled) ##
     Gets, or Sets whether the panel can be closed by the user via 'X' button.
 
@@ -198,6 +218,7 @@ Type: Boolean
 If supplied, will assign whether the panel can be closed.  
 
 ****
+<a name="close"></a>
 ## close() ##
     Closes the panel, this can be done even if closeable is not enabled.
 
@@ -295,6 +316,7 @@ Type: Function(data)
 The function callback to be called whenever this event has been triggered.  'this' is the panel itself and the parameter given is the custom data object defined by the event type received.  
 
 ****
+<a name="off"></a>
 ## off(eventType, handler) ##
     Unregisters an event on this panel.
 
@@ -307,6 +329,7 @@ Type: Function(panel, data)
 If supplied, will only remove an event that matches the given handler function.  
 
 ****
+<a name="trigger"></a>
 ## trigger(eventType, data) ##
     Manually triggers an event.  This will propagate to all panels and has
     the same functionality as wcDocker.trigger().
