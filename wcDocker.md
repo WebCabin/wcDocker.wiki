@@ -5,6 +5,7 @@ The main window instance.  This manages all of the docking panels and user input
 
 ****
 <a name="events"></a>
+## wcDocker EVENT defines ##  
 - **wcDocker.EVENT_UPDATED**  
    - Internal Value: 'panelUpdated'  
    - Data: None  
