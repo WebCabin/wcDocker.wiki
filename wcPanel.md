@@ -61,7 +61,7 @@ An optional parameter to cause a flashing effect on the window.
 String: The custom name of the button, used to identify it.  
 
 **className**  
-String: A custom class name to apply to the button.  Usually to define a custom icon for display.  Font Awesome [http://fortawesome.github.io/Font-Awesome/](http://fortawesome.github.io/Font-Awesome/) icons can also be used here, must supply all appropriate class names.    
+String: A custom class name to apply to the button.  Usually to define a custom icon for display.  [Font-Awesome](http://fortawesome.github.io/Font-Awesome/) icons can also be used here, must supply all appropriate class names.    
 
 **text**  
 String: In the case that the button icon does not display, you can associate a small (usually a single letter) text to appear in the button instead.  
@@ -73,7 +73,7 @@ String: A tooltip string for the button.
 Boolean: True to make the button a toggle button.  
 
 **toggleClassName**  
-String: An optional class name to be applied to the button when it is toggled, the original class name will be removed and replaced with this one. Good for having a different icon when the button is toggled. Font Awesome icons can also be used here, see **className**.  
+String: An optional class name to be applied to the button when it is toggled, the original class name will be removed and replaced with this one. Good for having a different icon when the button is toggled. [Font-Awesome](http://fortawesome.github.io/Font-Awesome/) icons can also be used here, see **className**.  
 
 ****
 <a name="removeButton"></a>
@@ -157,15 +157,14 @@ A CSS class name that defines the icon to display.
 ****
 <a name="faicon"></a>
 ## faicon(icon) ##
-    An alternative to the normal css icon, this uses the Font Awesome
-    [http://fortawesome.github.io/Font-Awesome/](http://fortawesome.github.io/Font-Awesome/) library.
+    An alternative to the normal css icon, this uses the [Font-Awesome](http://fortawesome.github.io/Font-Awesome/) library.
     Note: It is recommended that you supply the faicon as an options parameter
     on wcDocker.registerPanelType() function instead of using this function
     directly.
 
 **icon**  
 Type: String  
-The name of the icon defined by Font Awesome's library.  
+The name of the icon defined by [Font-Awesome](http://fortawesome.github.io/Font-Awesome/)'s library.  
 
 ****
 <a name="scroll"></a>
