@@ -4,6 +4,7 @@ wcLayout API
 Handles the contents of a panel.
 
 ****
+<a name="wcLayout"></a>
 ## new wcLayout($container, parent) ##
     You should not be constructing these by hand, every panel should construct their own.
 
@@ -16,6 +17,7 @@ Type: wcPanel object
 The panel that contains this layout.  
 
 ****
+<a name="addItem"></a>
 ## addItem(item, x, y, w, h) ##
     Adds a new DOM element into the layout.
 
@@ -31,6 +33,7 @@ An optional X and Y position to place the item in the layout's table grid.  If t
 An optional width and height value that determine the number of table grid cells to merge together for this item.  If the parameters are not supplied, only one cell is used.  
 
 ****
+<a name="item"></a>
 ## item(x, y) ##
 **Version: 2.0.0**  
 
@@ -40,10 +43,12 @@ An optional width and height value that determine the number of table grid cells
 The X and Y position of the table data element to retrieve.  
 
 ****
+<a name="clear"></a>
 ## clear() ##
     Clears the contents of the layout.
 
 ****
+<a name="startBatch"></a>
 ## startBatch() ##
 **Version: 2.0.0**  
 
@@ -56,12 +61,14 @@ The X and Y position of the table data element to retrieve.
     operation.
 
 ****
+<a name="finishBatch"></a>
 ## finishBatch() ##
 **Version: 2.0.0**  
 
     See startBatch().
 
 ****
+<a name="showGrid"></a>
 ## showGrid(enabled) ##
     Generally for debugging purposes, this will render dotted lines around
     each layout grid cell to help visuallize the current configuration of cells.
@@ -71,6 +78,7 @@ Type: Boolean
 Whether the cell grid should be visible.  
 
 ****
+<a name="gridSpacing"></a>
 ## gridSpacing(size) ##
 **Version: 2.0.0**  
 
@@ -81,6 +89,7 @@ Type: Integer
 If supplied, will assign a new spacing size.  
 
 ****
+<a name="gridAlternate"></a>
 ## gridAlternate(enabled) ##
 **Version: 2.0.0**  
 
@@ -91,5 +100,6 @@ Type: Boolean
 If supplied, sets whether each row in the grid should alternate their color.
 
 ****
+<a name="scene"></a>
 ## scene() ##
     Retrieves the main scene DOM element used to contain the layout.
