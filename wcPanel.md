@@ -58,22 +58,28 @@ An optional parameter to cause a flashing effect on the window.
     You can respond to press or toggle actions by catching the wcDocker.EVENT_BUTTON event.
 
 **name**  
-String: The custom name of the button, used to identify it.  
+Type: String  
+The custom name of the button, used to identify it.  
 
 **className**  
-String: A custom class name to apply to the button.  Usually to define a custom icon for display.  [Font-Awesome](http://fortawesome.github.io/Font-Awesome/) icons can also be used here, must supply all appropriate class names.    
+Type: String  
+A custom class name to apply to the button as its image.  [Font-Awesome](http://fortawesome.github.io/Font-Awesome/) icons can also be used here, must supply all appropriate class names.  
 
 **text**  
-String: In the case that the button icon does not display, you can associate a small (usually a single letter) text to appear in the button instead.  
+Type: String  
+In the case that the button icon does not display, you can associate a small (usually a single letter) text to appear in the button instead.  
 
 **tip**  
-String: A tooltip string for the button.  
+Type: String  
+A tooltip string for the button.  
 
 **isTogglable**  
-Boolean: True to make the button a toggle button.  
+Type: Boolean  
+True to make the button a toggle button.  
 
 **toggleClassName**  
-String: An optional class name to be applied to the button when it is toggled, the original class name will be removed and replaced with this one. Good for having a different icon when the button is toggled. [Font-Awesome](http://fortawesome.github.io/Font-Awesome/) icons can also be used here, see **className**.  
+Type: String  
+An optional class name to be applied to the button when it is toggled, the original class name will be removed and replaced with this one. Good for having a different icon when the button is toggled. [Font-Awesome](http://fortawesome.github.io/Font-Awesome/) icons can also be used here, see **className**.  
 
 ****
 <a name="removeButton"></a>
@@ -83,7 +89,8 @@ String: An optional class name to be applied to the button when it is toggled, t
     Removes a previously added button, identified by its name.
 
 **name**  
-String: The previously assigned name of the button to identify it.  
+Type: String  
+The previously assigned name of the button to identify it.  
 
 ****
 <a name="buttonState"></a>
@@ -93,10 +100,12 @@ String: The previously assigned name of the button to identify it.
     Gets, or Sets the current state of a custom button added with addButton().
 
 **name**  
-String: The name identifier of the button.  
+Type: String  
+The name identifier of the button.  
 
 **isToggled**  
-Boolean: An optional value to assign as the toggle state of the current button.
+Type: Boolean  
+An optional value to assign as the toggle state of the current button.
 
 ****
 <a name="pos"></a>
@@ -106,7 +115,7 @@ Boolean: An optional value to assign as the toggle state of the current button.
     is floating.
 
 **x, y**  
-Type: Number  
+Type: Number and Number  
 The desired X and Y screen position (in a percentage value from 0-1) in which to center the floating panel.
 
 ****
@@ -116,7 +125,7 @@ The desired X and Y screen position (in a percentage value from 0-1) in which to
     only work during the creation callback of a new panel.
 
 **x, y**  
-Type: Number  
+Type: Number and Number  
 The desired X and Y size, in pixels, for the panel.  
 
 ****
@@ -127,7 +136,7 @@ The desired X and Y size, in pixels, for the panel.
     as it can severely limit the users interaction.
 
 **x, y**  
-Type: Number  
+Type: Number and Number  
 The minimum X and Y size, in pixels, for this panel.  
 
 ****
@@ -138,7 +147,7 @@ The minimum X and Y size, in pixels, for this panel.
     as it can severely limit the users interaction.
 
 **x, y**  
-Type: Number  
+Type: Number and Number  
 The maximum X and Y size, in pixels, for this panel.  
 
 ****
@@ -173,7 +182,7 @@ The name of the icon defined by [Font-Awesome](http://fortawesome.github.io/Font
     scroll position.
 
 **x, y**  
-Type: Number  
+Type: Number and Number  
 If supplied, will assign a new X and Y scroll position for the panel.  
 
 ****
@@ -184,7 +193,7 @@ If supplied, will assign a new X and Y scroll position for the panel.
     If the visibility is not supplied, will retrieve the current visibility instead.
 
 **visible**  
-Type: Boolean
+Type: Boolean  
 If supplied, will assign the overflow visibility.
 
 ****
@@ -194,7 +203,7 @@ If supplied, will assign the overflow visibility.
     By default, x and y scroll is enabled.
 
 **x, y**  
-Type: Boolean  
+Type: Boolean and Boolean  
 Whether the layout can scroll in a direction.  
 
 ****
