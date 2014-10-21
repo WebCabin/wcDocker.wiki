@@ -14,6 +14,7 @@ This will create an iFrame and place it in a global DOM location.  It will then 
 [openSRC()](#openSRC)  
 [show()](#show)  
 [hide()](#hide)  
+[window()](#window)  
 [destroy()](#destroy)  
 
 ****
@@ -57,6 +58,11 @@ The HTML source code.
 <a name="show"></a>
 ## show() ##
     Allows the iFrame to be visible when the panel is visible.
+
+****
+<a name="window"></a>
+## window() ##
+    Retrieves the window from the iFrame object.
 
 ****
 <a name="hide"></a>
