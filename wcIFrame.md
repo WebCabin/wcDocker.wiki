@@ -9,7 +9,12 @@ This will create an iFrame and place it in a global DOM location.  It will then 
 ****
 ## Contents ##
 [Constructor](#wcIFrame)  
-[()](#)  
+[docker()](#docker)  
+[openURL()](#openURL)  
+[openSRC()](#openSRC)  
+[show()](#show)  
+[hide()](#hide)  
+[destroy()](#destroy)  
 
 ****
 <a name="wcIFrame"></a>
