@@ -8,20 +8,15 @@ For a currently working demo, try it here [http://docker.webcabin.org](http://do
 Please share your project with us that uses wcDocker!
 
 
-<a name="supported"></a>
-### The following features are supported currently: ###
-* Panels can be created, closed, moved, resized, and groupped together.
-* Panels can be detached from a dock position to float on their own, and then dock again.
-* Panels can include their own custom buttons in their upper-right area.
-* Panel buttons and tabs can contain their own icon image.
-* Panel configurations can be saved, then later restored.
-* Multiple panels of the same type can be created.
-* Built in context menu system with standard panel options as well as custom ones.
-* Event system for intercommunication between panels as well as to react on panel change events.
-* Allow styling of window colors and other options by using themed css files.
-* Create your own splitter widget within a panel.
-* Create your own tabbed frame widget within a panel.
-* Create your own iFrame widget within a panel.
+<a name="features"></a>
+### Features ###
+* Extremely responsive design!
+* Organization and duplicate panels at any time!
+* Easily create your own themes!
+* Comprehensive API Documentation!
+* Easily save and restore your layout!
+* Compatible with all major browsers, including IE8.
+* Completely free!
 
 ****
 <a name="change-log"></a>
@@ -31,6 +26,9 @@ Please share your project with us that uses wcDocker!
 - Improved auto scrolling of tab items when clicked.
 - Created a new wcCustomTabs object for creating docker styled tab areas inside a panel.
 - Floating panels can now be modal.
+- Create your own splitter widget within a panel.
+- Create your own tabbed frame widget within a panel.
+- Create your own iFrame widget within a panel.
 
 #### Version: 2.1.0 ####
 - wcDocker now has Bower support for easy package management.
