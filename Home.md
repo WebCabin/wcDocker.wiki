@@ -8,6 +8,7 @@ For a currently working demo, try it here [http://docker.webcabin.org](http://do
 Please share your project with us that uses wcDocker!
 
 
+<a name="supported"></a>
 ### The following features are supported currently: ###
 * Panels can be created, closed, moved, resized, and groupped together.
 * Panels can be detached from a dock position to float on their own, and then dock again.
@@ -21,6 +22,7 @@ Please share your project with us that uses wcDocker!
 * Re-use the internal splitter within your own panels.
 
 ****
+<a name="change-log"></a>
 ### Change Log ###
 #### Version: Trunk ####
 - Fixed issue with using normal CSS icons in the context menu.
@@ -62,6 +64,7 @@ Please share your project with us that uses wcDocker!
 - Fixed tabs disappearing when the panel is too small to fit them.
 
 ****
+<a name="dependencies"></a>
 # Dependencies #
 
 * JQuery Library version 1.11.1 [http://jquery.com/](http://jquery.com/)
@@ -69,6 +72,7 @@ Please share your project with us that uses wcDocker!
 * Font-Awesome [http://fortawesome.github.io/Font-Awesome/](http://fortawesome.github.io/Font-Awesome/)
 
 ****
+<a name="installation"></a>
 # Installation #
 
 wcDocker now uses [bower](http://bower.io/) for easy installation.  You can install bower using `npm`:
@@ -96,6 +100,7 @@ Once installed, all of the source files will now be located in the `bower_compon
 You may also include any of the optional css themes found in the `bower_components/wcdocker/Build/Themes/` folder.    
 
 ****
+<a name="license"></a>
 ## License ##
 
 [MIT License](http://www.opensource.org/licenses/mit-license.php)
@@ -109,6 +114,7 @@ The above copyright notice and this permission notice shall be included in all c
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ****
+<a name="comments"></a>
 ## Suggestions/Comments? ##
 Please feel free to contact me, Jeff Houde ([lochemage@gmail.com](mailto:lochemage@gmail.com)), for any information or to give feedback and suggestions.  Also, if you are a web programmer, and believe you can help, please let me know!
 
