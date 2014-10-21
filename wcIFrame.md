@@ -11,7 +11,7 @@ This will create an iFrame and place it in a global DOM location.  It will then 
 [Constructor](#wcIFrame)  
 [docker()](#docker)  
 [openURL()](#openURL)  
-[openSRC()](#openSRC)  
+[openHTML()](#openHTML)  
 [show()](#show)  
 [hide()](#hide)  
 [window()](#window)  
@@ -46,11 +46,11 @@ Type: String
 The full, or relative, path to the page.  
 
 ****
-<a name="openSRC"></a>
-## openSRC(src) ##
+<a name="openHTML"></a>
+## openHTML(html) ##
     Populates the iFrame with the given HTML source code.
 
-**src**  
+**html**  
 Type: String  
 The HTML source code.  
 
