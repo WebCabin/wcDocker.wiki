@@ -5,6 +5,20 @@ wcSplitter API
 The public interface for the panel splitter, separating two halves of the area by a moveable splitter bar.
 
 ****
+## Contents ##
+[Constructor](#wcSplitter)  
+[initLayouts()](#initLayouts)  
+[docker()](#docker)  
+[update()](#update)  
+[orientation()](#orientation)  
+[minSize()](#minSize)  
+[maxSize()](#maxSize)  
+[pos()](#pos)  
+[pane()](#pane)  
+[scrollable()](#scrollable)  
+[destroy()](#destroy)  
+
+****
 <a name="wcSplitter"></a>
 ## new wcSplitter(container, parent, orientation) ##
   Constructs a new splitter to split an area into two halves.
