@@ -3,7 +3,7 @@ Introduction
 
 Try the demo here:  [http://docker.webcabin.org/](http://docker.webcabin.org/)  
 
-wcDocker (Web Cabin Docker) is a powerful window layout system.  Its responsive design allows you to move, remove, create, and duplicate panels on the fly.
+wcDocker (Web Cabin Docker) is a powerful window layout system with a responsive and completely interactive design.  Move, remove, create, and duplicate panel windows at any time!  Organize how you wish!
 
 View the API documentation here: [https://github.com/WebCabin/wcDocker/wiki](https://github.com/WebCabin/wcDocker/wiki)  
 
