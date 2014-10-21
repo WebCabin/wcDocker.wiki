@@ -4,6 +4,25 @@ wcDocker API
 The main window instance.  This manages all of the docking panels and user input. There should only be one instance of this, although it is not enforced.
 
 ****
+## Contents ##
+[wcDocker DOCK defines](#docks)  
+[wcDocker EVENT defines](#events)  
+[Constructor](#wcDocker)  
+[registerPanelType](#registerPanelType)  
+[addPanel](#addPanel)  
+[removePanel](#removePanel)  
+[movePanel](#movePanel)  
+[findPanels](#findPanels)  
+[on](#on)  
+[off](#off)  
+[trigger](#trigger)  
+[basicMenu](#basicMenu)  
+[bypassMenu](#bypassMenu)  
+[save](#save)  
+[restore](#restore)  
+[clear](#clear)  
+
+****
 <a name="docks"></a>
 ## wcDocker DOCK defines ##
 <a name="DOCK_FLOAT"></a>
