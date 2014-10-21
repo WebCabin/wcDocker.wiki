@@ -7,21 +7,35 @@ The main window instance.  This manages all of the docking panels and user input
 <a name="docks"></a>
 ## wcDocker DOCK defines ##
 <a name="DOCK_FLOAT"></a>
-wcDocker.DOCK_FLOAT = "float" = Positions as a floating window.  
+- **wcDocker.DOCK_FLOAT**  
+    - Internal Value: "float"  
+    - Positions as a floating window.  
 <a name="DOCK_TOP"></a>
-wcDocker.DOCK_TOP = "top" = Positions on top of the full window or relative to the target panel.  
+- **wcDocker.DOCK_TOP**  
+    - Internal Value: "top"  
+    - Positions on top of the full window or relative to the target panel.  
 <a name="DOCK_BOTTOM"></a>
-wcDocker.DOCK_BOTTOM = "bottom" = Positions on the bottom of the full window or relative to the target panel.  
+- **wcDocker.DOCK_BOTTOM**  
+    - Internal Value: "bottom"  
+    - Positions on the bottom of the full window or relative to the target panel.  
 <a name="DOCK_LEFT"></a>
-wcDocker.DOCK_LEFT = "left" = Positions on the left of the full window or relative to the target panel.  
+- **wcDocker.DOCK_LEFT**  
+    - Internal Value: "left"  
+    - Positions on the left of the full window or relative to the target panel.  
 <a name="DOCK_RIGHT"></a>
-wcDocker.DOCK_RIGHT = "top" = Positions on the right of the full window or relative to the target panel.  
+- **wcDocker.DOCK_RIGHT**  
+    - Internal Value: "top"  
+    - Positions on the right of the full window or relative to the target panel.  
 
 **Version: Trunk**  
 <a name="DOCK_MODAL"></a>
-wcDocker.DOCK_MODAL = "modal" = Positions as a floating window and blocks all access to panels beneath until it has been closed.  
+- **wcDocker.DOCK_MODAL**  
+    - Internal Value: "modal"  
+    - Positions as a floating window and blocks all access to panels beneath until it has been closed.  
 <a name="DOCK_STACKED"></a>
-wcDocker.DOCK_STACKED = "stacked" = Merges the new panel with an existing target panel as a new tab item.  
+- **wcDocker.DOCK_STACKED**  
+    - Internal Value: "stacked"  
+    - Merges the new panel with an existing target panel as a new tab item.  
 
 ****
 <a name="events"></a>
