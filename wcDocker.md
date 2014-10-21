@@ -5,9 +5,9 @@ The main window instance.  This manages all of the docking panels and user input
 
 ****
 ## Contents ##
-[wcDocker DOCK defines](#docks)  
-[wcDocker EVENT defines](#events)  
-[wcDocker ORIENTATION defines](#orientations)  
+[Definitions: DOCK](#docks)  
+[Definitions: EVENT](#events)  
+[Definitions: ORIENTATION](#orientations)  
 [Constructor](#wcDocker)  
 [registerPanelType()](#registerPanelType)  
 [addPanel()](#addPanel)  
@@ -25,7 +25,7 @@ The main window instance.  This manages all of the docking panels and user input
 
 ****
 <a name="docks"></a>
-## wcDocker DOCK defines ##
+## Definitions: DOCK ##
 <a name="DOCK_FLOAT"></a>
 - **wcDocker.DOCK_FLOAT**  
     - Internal Value: "float"  
@@ -59,7 +59,7 @@ The main window instance.  This manages all of the docking panels and user input
 
 ****
 <a name="events"></a>
-## wcDocker EVENT defines ##
+## Definitions: EVENT ##
 <a name="EVENT_UPDATED"></a>
 - **wcDocker.EVENT_UPDATED**  
    - Internal Value: 'panelUpdated'  
@@ -162,7 +162,7 @@ The main window instance.  This manages all of the docking panels and user input
 
 ****
 <a name="orientations"></a>
-## wcDocker ORIENTATION defines ##
+## Definitions: ORIENTATION ##
 <a name="ORIENTATION_VERTICAL"></a>
 - **wcDocker.ORIENTATION_VERTICAL**  
     - Internal Value: false  
