@@ -5,6 +5,23 @@ wcTabFrame API
 This is a tabbed document designed to follow the style of docker and its current theme system, for use inside a panel layout.  Each tab is accompanied by its own tab content area that is a wcLayout.  It supports tab re-ordering and removal, but does not allow the tab to be dragged and docked elsewhere.
 
 ****
+## Contents ##
+[Constructor](#wcTabFrame)  
+[docker()](#docker)  
+[update()](#update)  
+[destroy()](#destroy)  
+[addTab()](#addTab)  
+[removeTab()](#removeTab)  
+[tab()](#tab)  
+[layout()](#layout)  
+[moveTab()](#moveTab)  
+[closeable()](#closeable)  
+[scrollable()](#scrollable)  
+[overflowVisible()](#overflowVisible)  
+[icon()](#icon)  
+[faicon()](#faicon)  
+
+****
 <a name="wcTabFrame"></a>
 ## new wcTabFrame(container, parent) ##
     The constructor to create the tabbed area.  The container element given
@@ -31,7 +48,7 @@ The panel that contains this layout.
 
 ****
 <a name="destroy"></a>
-## destroy() ##  
+## destroy() ##
     Destroys the tab document and all content layouts.
 
 ****
@@ -123,7 +140,7 @@ If supplied, assigns whether the tab is scroll-able on that axis.
 
 ****
 <a name="overflowVisible"></a>
-## overflowVisible(index, visible) ##  
+## overflowVisible(index, visible) ##
     Gets, or Sets whether a given tab area allows child elements to
     be visible outside of its content area (e.g. popup menu).
 
@@ -137,7 +154,7 @@ If supplied, assigns whether overflow is enabled on this tab.
 
 ****
 <a name="icon"></a>
-## icon(index, icon) ##  
+## icon(index, icon) ##
     Assigns a CSS class to appear as a given tabs icon image.  
 
 **index**  
@@ -150,7 +167,7 @@ A CSS class name that represents the icon.
 
 ****
 <a name="faicon"></a>
-## faicon(index, icon) ##  
+## faicon(index, icon) ##
     An alternative to the normal css icon, this uses the [Font-Awesome](http://fortawesome.github.io/Font-Awesome/) library.
     Note: You do not need to include the initial "fa fa-" as part of the icon name.
 
