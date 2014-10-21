@@ -4,88 +4,128 @@ wcDocker API
 The main window instance.  This manages all of the docking panels and user input. There should only be one instance of this, although it is not enforced.
 
 ****
+<a name="docks"></a>
+## wcDocker DOCK defines ##
+<a name="DOCK_FLOAT"></a>
+wcDocker.DOCK_FLOAT = "float" = Positions as a floating window.  
+<a name="DOCK_TOP"></a>
+wcDocker.DOCK_TOP = "top" = Positions on top of the full window or relative to the target panel.  
+<a name="DOCK_BOTTOM"></a>
+wcDocker.DOCK_BOTTOM = "bottom" = Positions on the bottom of the full window or relative to the target panel.  
+<a name="DOCK_LEFT"></a>
+wcDocker.DOCK_LEFT = "left" = Positions on the left of the full window or relative to the target panel.  
+<a name="DOCK_RIGHT"></a>
+wcDocker.DOCK_RIGHT = "top" = Positions on the right of the full window or relative to the target panel.  
+
+**Version: Trunk**  
+<a name="DOCK_MODAL"></a>
+wcDocker.DOCK_MODAL = "modal" = Positions as a floating window and blocks all access to panels beneath until it has been closed.  
+<a name="DOCK_STACKED"></a>
+wcDocker.DOCK_STACKED = "stacked" = Merges the new panel with an existing target panel as a new tab item.  
+
+****
 <a name="events"></a>
 ## wcDocker EVENT defines ##
+<a name="EVENT_UPDATED"></a>
 - **wcDocker.EVENT_UPDATED**  
    - Internal Value: 'panelUpdated'  
    - Data: None  
    - When the panel is updated internally (usually when it is resized).  
+<a name="EVENT_CLOSED"></a>
 - **wcDocker.EVENT_CLOSED**  
    - Internal Value: 'panelClosed'  
    - Data: None  
    - When the panel has been closed and is about to be destroyed.  
+<a name="EVENT_ATTACHED"></a>
 - **wcDocker.EVENT_ATTACHED**  
    - Internal Value: 'panelAttached'  
    - Data: None  
    - When the panel has changed from a floating panel to a docked panel.  
+<a name="EVENT_ATTACHED"></a>
 - **wcDocker.EVENT_DETACHED**  
    - Internal Value: 'panelDetached'  
    - Data: None  
    - When the panel has changed from a docked panel to a floating panel.  
+<a name="EVENT_MOVED"></a>
 - **wcDocker.EVENT_MOVED**  
    - Internal Value: 'panelMoved'  
    - Data: None  
    - Whenever the position of the panel has changed.  
+<a name="EVENT_RESIZED"></a>
 - **wcDocker.EVENT_RESIZED**  
    - Internal Value: 'panelResized'  
    - Data: None  
    - Whenever the size of the panel has changed.  
+<a name="EVENT_SCROLLED"></a>
 - **wcDocker.EVENT_SCROLLED**  
    - Internal Value: 'panelScrolled'  
    - Data: None  
    - Whenever the contents of the panel has scrolled.  
+<a name="EVENT_SAVE_LAYOUT"></a>
 - **wcDocker.EVENT_SAVE_LAYOUT**  
    - Internal Value: 'layoutSave'  
    - Data: An empty object which can be assigned any options you wish to save for the given panel.  
    - Whenever the layout is being saved on this panel.  
+<a name="EVENT_RESTORE_LAYOUT"></a>
 - **wcDocker.EVENT_RESTORE_LAYOUT**  
    - Internal Value: 'layoutRestore'  
    - Data: An object that matches the previously saved data from wcDocker.EVENT_SAVE_LAYOUT.  
    - Whenever the layout is being restored on this panel.  
 
 **Version: 2.0.0**  
+<a name="EVENT_BUTTON"></a>
 - **wcDocker.EVENT_BUTTON**  
    - Internal Value: 'panelButton'  
    - Data: {name: String, isToggled: Boolean}  
    - Whenever a custom button, added with wcPanel.addButton(), for the panel is pressed or toggled by the user, this event is triggered with a data object in the form {name:String, isToggled:Boolean}.  The name is the name identifier used as the first parameter of the addButton() function and isToggled shows whether a toggle-able button is toggled.  
+<a name="EVENT_MOVE_STARTED"></a>
 - **wcDocker.EVENT_MOVE_STARTED**  
    - Internal Value: 'panelMoveStarted'  
    - Data: None  
    - When the position of the panel has started moving.  
+<a name="EVENT_MOVE_ENDED"></a>
 - **wcDocker.EVENT_MOVE_ENDED**  
    - Internal Value: 'panelMoveEnded'  
    - Data: None  
    - When the position of the panel has stopped moving.  
+<a name="EVENT_RESIZE_STARTED"></a>
 - **wcDocker.EVENT_RESIZE_STARTED**  
    - Internal Value: 'panelResizeStarted'  
    - Data: None  
    - Whenever the size of the panel has started changing.  
+<a name="EVENT_RESIZE_ENDED"></a>
 - **wcDocker.EVENT_RESIZE_ENDED**  
    - Internal Value: 'panelResizeEnded'  
    - Data: None  
    - Whenever the size of the panel has stopped changing.  
 
 **Version: 2.1.0**  
+<a name="EVENT_VISIBILITY_CHANGED"></a>
 - **wcDocker.EVENT_VISIBILITY_CHANGED**  
    - Internal Value: 'panelVisibilityChanged'  
    - Data: None  
    - Whenever the panel becomes visible or invisible to the user (via tab change).  See wcPanel.isVisible().  
+<a name="EVENT_BEGIN_DOCK"></a>
 - **wcDocker.EVENT_BEGIN_DOCK**  
    - Internal Value: 'panelBeginDock'  
    - Data: None  
    - Triggered when the user begins moving a panel via drag-drop.  
+<a name="EVENT_END_DOCK"></a>
 - **wcDocker.EVENT_END_DOCK**  
    - Internal Value: 'panelEndDock'  
    - Data: None  
    - Triggered when the user releases the moving panel to a location.  
+<a name="EVENT_GAIN_FOCUS"></a>
 - **wcDocker.EVENT_GAIN_FOCUS**  
    - Internal Value: 'panelGainFocus'  
    - Data: None  
    - Triggered whenever the user clicks on the panel to bring it into focus.  
+<a name="EVENT_LOST_FOCUS"></a>
 - **wcDocker.EVENT_LOST_FOCUS**  
    - Internal Value: 'panelLostFocus'  
    - Data: None  
    - Triggered whenever a currently in-focus panel loses its focus.  
+
 ****
 <a name="wcDocker"></a>
 ## new wcDocker(container, options) ##
@@ -158,16 +198,7 @@ A string that matches a previously registered panel type, case sensitive.
 **location**  
 Type: String  
 An enumerated string value that determines where the new panel should be positioned.  
-The following values are supported:  
-wcDocker.DOCK_FLOAT = "float" = Positions as a floating window.  
-wcDocker.DOCK_TOP = "top" = Positions on top of the full window or relative to the target panel.  
-wcDocker.DOCK_BOTTOM = "bottom" = Positions on the bottom of the full window or relative to the target panel.  
-wcDocker.DOCK_LEFT = "left" = Positions on the left of the full window or relative to the target panel.  
-wcDocker.DOCK_RIGHT = "top" = Positions on the right of the full window or relative to the target panel.  
-
-**Version: Trunk**  
-wcDocker.DOCK_MODAL = "modal" = Positions as a floating window and blocks all access to panels beneath until it has been closed.  
-wcDocker.DOCK_STACKED = "stacked" = Merges the new panel with an existing target panel as a new tab item.  
+Valid docking positions are listed [here](#docks).
 
 **allowGroup**  
 **Version: < 2.0.0**  
@@ -329,4 +360,3 @@ A metadata string previously retrieved from the save() function.
 <a name="clear"></a>
 ## clear() ##
     Removes all panels from the window and leaves you with the central layout only.
-
