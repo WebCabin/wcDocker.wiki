@@ -47,11 +47,11 @@ The full, or relative, path to the page.
 ****
 <a name="openSRC"></a>
 ## openSRC(src) ##
-    Assigns a given JavaScript source code to the iFrame.
+    Populates the iFrame with the given HTML source code.
 
 **src**  
 Type: String  
-The JavaScript source code.  
+The HTML source code.  
 
 ****
 <a name="show"></a>
