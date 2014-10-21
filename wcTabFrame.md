@@ -8,7 +8,6 @@ This is a tabbed document designed to follow the style of docker and its current
 ## Contents ##
 [Constructor](#wcTabFrame)  
 [docker()](#docker)  
-[update()](#update)  
 [destroy()](#destroy)  
 [addTab()](#addTab)  
 [removeTab()](#removeTab)  
@@ -40,11 +39,6 @@ The panel that contains this layout.
 <a name="docker"></a>
 ## docker() ##
     A convenience function that retrieves the owning docker instance.
-
-****
-<a name="update"></a>
-## update() ##
-    Updates the tab positioning and any buttons.
 
 ****
 <a name="destroy"></a>
