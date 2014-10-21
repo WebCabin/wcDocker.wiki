@@ -7,6 +7,7 @@ The main window instance.  This manages all of the docking panels and user input
 ## Contents ##
 [wcDocker DOCK defines](#docks)  
 [wcDocker EVENT defines](#events)  
+[wcDocker ORIENTATION defines](#orientations)  
 [Constructor](#wcDocker)  
 [registerPanelType()](#registerPanelType)  
 [addPanel()](#addPanel)  
@@ -158,6 +159,18 @@ The main window instance.  This manages all of the docking panels and user input
    - Internal Value: 'panelLostFocus'  
    - Data: None  
    - Triggered whenever a currently in-focus panel loses its focus.  
+
+****
+<a name="orientations"></a>
+## wcDocker ORIENTATION defines ##
+<a name="ORIENTATION_VERTICAL"></a>
+- **wcDocker.ORIENTATION_VERTICAL**  
+    - Internal Value: false  
+    - Lays a splitter vertically (a pane to the top and bottom).  
+<a name="ORIENTATION_HORIZONTAL"></a>
+- **wcDocker.ORIENTATION_HORIZONTAL**  
+    - Internal Value: true  
+    - Lays a splitter horizontally (a pane to the left and right).  
 
 ****
 <a name="wcDocker"></a>
