@@ -9,7 +9,6 @@ The public interface for the panel splitter, separating two halves of the area b
 [Constructor](#wcSplitter)  
 [initLayouts()](#initLayouts)  
 [docker()](#docker)  
-[update()](#update)  
 [orientation()](#orientation)  
 [minSize()](#minSize)  
 [maxSize()](#maxSize)  
@@ -45,11 +44,6 @@ The orientation of the splitter bar.  You can use the convenient constants wcDoc
 <a name="docker"></a>
 ## docker() ##
     Provides access to the main wcDocker object.
-
-****
-<a name="update"></a>
-## update() ##
-    Updates the contents and sizing of the splitter, use this whenever it container is resized.
 
 ****
 <a name="orientation"></a>
