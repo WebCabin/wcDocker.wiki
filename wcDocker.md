@@ -4,6 +4,7 @@ wcDocker API
 The main window instance.  This manages all of the docking panels and user input. There should only be one instance of this, although it is not enforced.
 
 ****
+<a name="wcDocker"></a>
 ## new wcDocker(container, options) ##
     Constructs a new docker window.
 
@@ -21,6 +22,7 @@ An optional object that can define any options you wish to initialize the the do
     Whether to allow the built in context menu system.  
 
 ****
+<a name="registerPanelType"></a>
 ## registerPanelType(name, optionsOrCallback) ##
     Registers a new panel type, all panels must be registered before use.
 
@@ -60,6 +62,7 @@ Default: false
 This parameter remains for legacy purposes, recommended that you use an options object from the previous parameter and use the **isPrivate** option instead.  
 
 ****
+<a name="addPanel"></a>
 ## addPanel(typeName, location, targetPanel, rect) ##
     Adds a new instance of a panel type to the window.
 
@@ -99,6 +102,7 @@ Type: Object
 An optional rectangle object with the parameters x, y, w, h that give you better control over the position and size of the new panel.  x and y parameters are optional, and only work when the panel is floating.  w and h values are width and height of the panel in pixels, any value less than zero will be ignored.
 
 ****
+<a name="removePanel"></a>
 ## removePanel(panel) ##
     Removes a panel from the window.
 
@@ -109,6 +113,7 @@ Type: wcPanel object
 The panel object to remove.  
 
 ****
+<a name="movePanel"></a>
 ## movePanel(panel, location, targetPanel, rect) ##
     Moves an already created panel to a new docking position in the window.
 
@@ -139,6 +144,7 @@ Type: Object
 An optional rectangle object with the parameters x, y, w, h that give you better control over the position and size of the moved panel.  x and y parameters are optional, and only work when the panel is floating.  w and h values are width and height of the panel in pixels, any value less than zero will be ignored.  
 
 ****
+<a name="findPanels"></a>
 ## findPanels(typeName) ##
     Searches the window for all panels of a given type.
 
@@ -149,6 +155,7 @@ Type: String
 A string that matches a previously registered panel type, case sensitive.  
 
 ****
+<a name="on"></a>
 ## on(eventType, handler) ##
 **Version: 2.0.0**  
 
@@ -163,6 +170,7 @@ Type: Function(data)
 The function callback to be called whenever this event has been triggered.  'this' is the docker itself and the parameter given is the custom data object defined by the actual event being received.  
 
 ****
+<a name="off"></a>
 ## off(eventType, handler) ##
 **Version: 2.0.0**  
 
@@ -177,6 +185,7 @@ Type: Function(panel, data)
 If supplied, will only remove an event that matches the given handler function.  
 
 ****
+<a name="trigger"></a>
 ## trigger(eventName, data) ##
     Manually triggers an event on all panels.
 
@@ -189,6 +198,7 @@ Type: Object
 A custom data object to be passed in to all receiving event handlers.  
 
 ****
+<a name="basicMenu"></a>
 ## basicMenu(selector, itemListOrBuildFunc, includeDefault) ##
     A simplified method for creating a basic context menu.  If you wish to use a more
     complex context menu, you can use $.contextMenu library directly.
@@ -210,6 +220,7 @@ Type: Boolean
 If true, will also include all the default context menu options supplied by the panel.  
 
 ****
+<a name="bypassMenu"></a>
 ## bypassMenu() ##
 **Version: 2.0.0**  
 
@@ -217,10 +228,12 @@ If true, will also include all the default context menu options supplied by the 
     that is about to appear.
 
 ****
+<a name="save"></a>
 ## save() ##
     Saves the entire layout configuration and returns you a metadata string.
 
 ****
+<a name="restore"></a>
 ## restore(data) ##
     Restores a previously saved layout configuration.
     This will reconstruct all panels.
@@ -230,6 +243,7 @@ Type: String
 A metadata string previously retrieved from the save() function.  
 
 ****
+<a name="clear"></a>
 ## clear() ##
     Removes all panels from the window and leaves you with the central layout only.
 
