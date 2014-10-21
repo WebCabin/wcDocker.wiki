@@ -4,6 +4,33 @@ wcPanel API
 The public interface for the docking panel, it contains a layout that can be filled with custom elements and a number of convenience functions for use.
 
 ****
+## Contents ##
+[Constructor(type)](#wcPanel)
+[docker()](#docker)  
+[title(title)](#title)  
+[layout()](#layout)  
+[focus(flash)](#focus)  
+[isVisible()](#isVisible)  
+[addButton(name, className, text, tip, isTogglable, toggleClassName)](#addButton)  
+[removeButton(name)](#removeButton)  
+[buttonState(name, isToggled)](#buttonState)  
+[pos(x, y)](#pos)  
+[size(x, y)](#size)  
+[minSize(x, y)](#minSize)  
+[maxSize(x, y)](#maxSize)  
+[icon(icon)](#icon)  
+[faicon(icon)](#faicon)  
+[scroll(x, y)](#scroll)  
+[overflowVisible(visible)](#overflowVisible)  
+[scrollable(x, y)](#scrollable)  
+[moveable(enabled)](#moveable)  
+[closeable(enabled)](#closeable)  
+[close()](#close)  
+[on(eventType, handler)](#on)  
+[off(eventType, handler)](#off)  
+[trigger(eventType, data)](#trigger)  
+
+****
 <a name="wcPanel"></a>
 ## new wcPanel(type) ##
     You should not be constructing these by hand, instead use wcDocker.addPanel()
@@ -130,7 +157,7 @@ The desired X and Y size, in pixels, for the panel.
 
 ****
 <a name="minSize"></a>
-## minSize ##
+## minSize(x, y) ##
     Designates a minimum constraint size for this panel.  It is recommended
     that you minimize use of this function except in extreme circumstances,
     as it can severely limit the users interaction.
