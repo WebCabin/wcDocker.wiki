@@ -4,6 +4,88 @@ wcDocker API
 The main window instance.  This manages all of the docking panels and user input. There should only be one instance of this, although it is not enforced.
 
 ****
+<a name="events"></a>
+- **wcDocker.EVENT_UPDATED**  
+   - Internal Value: 'panelUpdated'  
+   - Data: None  
+   - When the panel is updated internally (usually when it is resized).  
+- **wcDocker.EVENT_CLOSED**  
+   - Internal Value: 'panelClosed'  
+   - Data: None  
+   - When the panel has been closed and is about to be destroyed.  
+- **wcDocker.EVENT_ATTACHED**  
+   - Internal Value: 'panelAttached'  
+   - Data: None  
+   - When the panel has changed from a floating panel to a docked panel.  
+- **wcDocker.EVENT_DETACHED**  
+   - Internal Value: 'panelDetached'  
+   - Data: None  
+   - When the panel has changed from a docked panel to a floating panel.  
+- **wcDocker.EVENT_MOVED**  
+   - Internal Value: 'panelMoved'  
+   - Data: None  
+   - Whenever the position of the panel has changed.  
+- **wcDocker.EVENT_RESIZED**  
+   - Internal Value: 'panelResized'  
+   - Data: None  
+   - Whenever the size of the panel has changed.  
+- **wcDocker.EVENT_SCROLLED**  
+   - Internal Value: 'panelScrolled'  
+   - Data: None  
+   - Whenever the contents of the panel has scrolled.  
+- **wcDocker.EVENT_SAVE_LAYOUT**  
+   - Internal Value: 'layoutSave'  
+   - Data: An empty object which can be assigned any options you wish to save for the given panel.  
+   - Whenever the layout is being saved on this panel.  
+- **wcDocker.EVENT_RESTORE_LAYOUT**  
+   - Internal Value: 'layoutRestore'  
+   - Data: An object that matches the previously saved data from wcDocker.EVENT_SAVE_LAYOUT.  
+   - Whenever the layout is being restored on this panel.  
+
+**Version: 2.0.0**  
+- **wcDocker.EVENT_BUTTON**  
+   - Internal Value: 'panelButton'  
+   - Data: {name: String, isToggled: Boolean}  
+   - Whenever a custom button, added with wcPanel.addButton(), for the panel is pressed or toggled by the user, this event is triggered with a data object in the form {name:String, isToggled:Boolean}.  The name is the name identifier used as the first parameter of the addButton() function and isToggled shows whether a toggle-able button is toggled.  
+- **wcDocker.EVENT_MOVE_STARTED**  
+   - Internal Value: 'panelMoveStarted'  
+   - Data: None  
+   - When the position of the panel has started moving.  
+- **wcDocker.EVENT_MOVE_ENDED**  
+   - Internal Value: 'panelMoveEnded'  
+   - Data: None  
+   - When the position of the panel has stopped moving.  
+- **wcDocker.EVENT_RESIZE_STARTED**  
+   - Internal Value: 'panelResizeStarted'  
+   - Data: None  
+   - Whenever the size of the panel has started changing.  
+- **wcDocker.EVENT_RESIZE_ENDED**  
+   - Internal Value: 'panelResizeEnded'  
+   - Data: None  
+   - Whenever the size of the panel has stopped changing.  
+
+**Version: 2.1.0**  
+- **wcDocker.EVENT_VISIBILITY_CHANGED**  
+   - Internal Value: 'panelVisibilityChanged'  
+   - Data: None  
+   - Whenever the panel becomes visible or invisible to the user (via tab change).  See wcPanel.isVisible().  
+- **wcDocker.EVENT_BEGIN_DOCK**  
+   - Internal Value: 'panelBeginDock'  
+   - Data: None  
+   - Triggered when the user begins moving a panel via drag-drop.  
+- **wcDocker.EVENT_END_DOCK**  
+   - Internal Value: 'panelEndDock'  
+   - Data: None  
+   - Triggered when the user releases the moving panel to a location.  
+- **wcDocker.EVENT_GAIN_FOCUS**  
+   - Internal Value: 'panelGainFocus'  
+   - Data: None  
+   - Triggered whenever the user clicks on the panel to bring it into focus.  
+- **wcDocker.EVENT_LOST_FOCUS**  
+   - Internal Value: 'panelLostFocus'  
+   - Data: None  
+   - Triggered whenever a currently in-focus panel loses its focus.  
+****
 <a name="wcDocker"></a>
 ## new wcDocker(container, options) ##
     Constructs a new docker window.
