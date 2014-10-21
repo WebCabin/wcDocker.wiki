@@ -1,12 +1,11 @@
 Introduction
 ============
 
-wcDocker (Web Cabin Docker) is a page layout framework that gives you dynamic docking panels.  Panels can float on their own or be docked on any side of any other panel.  All panels can be moved, resized, removed, and created at will by the user (unless otherwise restricted).  This project is currently under development by Jeff Houde (lochemage@gmail.com).  wcDocker requires the JQuery library, currently developed using version 1.11.1 although earlier versions should work as well.
+Try the demo here:  [http://docker.webcabin.org/](http://docker.webcabin.org/)  
 
-For a currently working demo, try it here [http://docker.webcabin.org](http://docker.webcabin.org)
+wcDocker (Web Cabin Docker) is a powerful window layout system.  Its responsive design allows you to move, remove, create, and duplicate panels on the fly.
 
-Please share your project with us that uses wcDocker!
-
+View the API documentation here: [https://github.com/WebCabin/wcDocker/wiki](https://github.com/WebCabin/wcDocker/wiki)  
 
 <a name="features"></a>
 ### Features ###
