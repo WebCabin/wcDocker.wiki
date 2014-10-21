@@ -1,12 +1,27 @@
 wcLayout API
 ============
 
-Handles the contents of a panel.
+A layout object that organizes items inside it into a grid pattern.
+
+
+****
+## Contents ##
+[Constructor](#wcLayout)  
+[addItem()](#addItem)  
+[item()](#item)  
+[clear()](#clear)  
+[startBatch()](#startBatch)  
+[finishBatch()](#finishBatch)  
+[showGrid()](#showGrid)  
+[gridSpacing()](#gridSpacing)  
+[gridAlternate()](#gridAlternate)  
+[scene()](#scene)  
 
 ****
 <a name="wcLayout"></a>
 ## new wcLayout($container, parent) ##
-    You should not be constructing these by hand, every panel should construct their own.
+    You should not be constructing these by hand, every panel
+    should construct their own.
 
 **$container**  
 Type: JQuery collection object  
