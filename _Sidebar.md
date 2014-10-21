@@ -1,5 +1,5 @@
 # [Home](https://github.com/WebCabin/wcDocker/wiki/Home)  
-[Instructions](https://github.com/WebCabin/wcDocker/wiki/Instructions)  
+[How-To](https://github.com/WebCabin/wcDocker/wiki/How-To)  
 
 ## API Documentation: ##  
 [wcDocker](https://github.com/WebCabin/wcDocker/wiki/wcDocker)  
