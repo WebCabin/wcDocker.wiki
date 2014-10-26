@@ -204,13 +204,18 @@ The name of the icon defined by [Font-Awesome](http://fortawesome.github.io/Font
 
 ****
 <a name="scroll"></a>
-## scroll(x, y) ##
+## scroll(x, y, duration) ##
     Either scrolls the panel to a given position, or retrieves the current
     scroll position.
 
 **x, y**  
 Type: Number and Number  
 If supplied, will assign a new X and Y scroll position for the panel.  
+
+**duration**  
+**Version: Trunk**  
+Type: Number  
+If supplied and greater than 0, the scroll movement will be animated.  The duration of the animation is in milliseconds.  
 
 ****
 <a name="overflowVisible"></a>
