@@ -135,25 +135,29 @@ Type: Boolean
 An optional value to assign as the toggle state of the current button.
 
 ****
-<a name="pos"></a>
-## pos(x, y) ##
+<a name="initPos"></a>
+## initPos(x, y) ##
     Gets, or Sets the desired starting position for the panel.  Note: Setting the
     position only works during the creation callback of a new panel and only if it
     is floating.
 
 **x, y**  
-Type: Number and Number  
-The desired X and Y screen position (in a percentage value from 0-1) in which to center the floating panel.
+Type: Number or String  
+The desired X and Y screen position (in a percentage value from 0-1) in which to center the floating panel.  
+**Version: Trunk**  
+This can also be a string value with a 'px' or '%' suffix.  
 
 ****
-<a name="size"></a>
-## size(x, y) ##
+<a name="initSize"></a>
+## initSize(x, y) ##
     Sets the initial desired size of the panel.  Note: Setting the size will
     only work during the creation callback of a new panel.
 
 **x, y**  
-Type: Number and Number  
+Type: Number or String  
 The desired X and Y size, in pixels, for the panel.  
+**Version: Trunk**  
+This can also be a string value with a 'px' or '%' suffix.  
 
 ****
 <a name="minSize"></a>
@@ -163,8 +167,10 @@ The desired X and Y size, in pixels, for the panel.
     as it can severely limit the users interaction.
 
 **x, y**  
-Type: Number and Number  
+Type: Number or String  
 The minimum X and Y size, in pixels, for this panel.  
+**Version: Trunk**  
+This can also be a string value with a 'px' or '%' suffix.  
 
 ****
 <a name="maxSize"></a>
@@ -174,8 +180,10 @@ The minimum X and Y size, in pixels, for this panel.
     as it can severely limit the users interaction.
 
 **x, y**  
-Type: Number and Number  
+Type: Number and String  
 The maximum X and Y size, in pixels, for this panel.  
+**Version: Trunk**  
+This can also be a string value with a 'px' or '%' suffix.  
 
 ****
 <a name="icon"></a>
