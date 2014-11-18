@@ -4,7 +4,7 @@ wcIFrame API
 
 The wcIFrame widget makes it easier to include an iFrame into your panel.  Because an iFrame's contents is cleared whenever it is moved in the DOM heirarchy (and changing a panels docking position causes DOM changes), special care must be taken when using them.
 
-This will create an iFrame and place it in a global DOM location.  It will then match its own size and position to a specified element found on the owner panel.  It works rather well except, but has its limitations.  Since the iFrame is essentially on top of the window, it can not be only partially hidden.  If the element it is matching is partway hidden beyond the bounds of the panel, then the iFrame will just appear visible beyond the bounds of that panel.  
+This will create an iFrame and place it in a global DOM location.  It will then match its own size and position to a specified element found on the owner panel.  It works rather well, but has its limitations.  Since the iFrame is essentially on top of the window, it can not be only partially hidden.  If the element it is matching is partway hidden beyond the bounds of the panel, then the iFrame will just appear visible beyond the bounds of that panel.  
 
 ****
 ## Contents ##
