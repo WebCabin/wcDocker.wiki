@@ -189,14 +189,14 @@ This can also be a string value with a 'px' or '%' suffix.
 
 ****
 <a name="width"></a>
-**Version: Trunk**  
 ## width() ##
+**Version: Trunk**  
     Retrieves the width of the panel content area.
 
 ****
 <a name="height"></a>
-**Version: Trunk**  
 ## height() ##
+**Version: Trunk**  
     Retrieves the height of the panel content area.
 
 ****
