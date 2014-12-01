@@ -223,7 +223,10 @@ A function or object constructor, or an options object that contains one along w
 - **options**  
     Type: Object  
     A custom options value to be passed into the new panel constructor or creation function as the second parameter.  
-
+- **limit**  
+    **Version: Trunk**  
+    Type: Number  
+    Enforces a limited number of this panel type from being created by the user.
 
 **isPrivate**  
 Type: Boolean  
