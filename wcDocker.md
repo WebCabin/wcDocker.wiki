@@ -160,6 +160,13 @@ The main window instance.  This manages all of the docking panels and user input
    - Data: None  
    - Triggered whenever a currently in-focus panel loses its focus.  
 
+**Version: Trunk**  
+<a name="EVENT_INIT"></a>
+- **wcDocker.EVENT_INIT**  
+   - Internal Value: 'panelInit'  
+   - Data: None  
+   - Triggered once before a panel's first update.  
+
 ****
 <a name="orientations"></a>
 ## Definitions: ORIENTATION ##
