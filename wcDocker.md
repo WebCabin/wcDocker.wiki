@@ -11,7 +11,7 @@ The main window instance.  This manages all of the docking panels and user input
 [Constructor](#wcDocker)  
 [registerPanelType()](#registerPanelType)  
 [panelTypes()](#panelTypes)  
-[paneltypeInfo()](#panelTypeInfo)  
+[panelTypeInfo()](#panelTypeInfo)  
 [addPanel()](#addPanel)  
 [removePanel()](#removePanel)  
 [movePanel()](#movePanel)  
