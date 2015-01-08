@@ -258,7 +258,7 @@ If set to true, panels registered as private will also appear in the result list
 **Version: Trunk**  
 ## panelTypeInfo(typeName) ##
     Retrieves the options data associated with a given panel type when it was registered.
-    Also see [wcPanel.info()](https://github.com/WebCabin/wcDocker/wiki/wcPanel#info).
+Also see [wcPanel.info()](https://github.com/WebCabin/wcDocker/wiki/wcPanel#info).
 
 **typeName**  
 Type: String  
