@@ -11,6 +11,7 @@ The main window instance.  This manages all of the docking panels and user input
 [Constructor](#wcDocker)  
 [registerPanelType()](#registerPanelType)  
 [panelTypes()](#panelTypes)  
+[paneltypeInfo()](#panelTypeInfo)  
 [addPanel()](#addPanel)  
 [removePanel()](#removePanel)  
 [movePanel()](#movePanel)  
@@ -251,6 +252,15 @@ This parameter remains for legacy purposes, recommended that you use an options 
 type: Boolean  
 Default: false  
 If set to true, panels registered as private will also appear in the result list.  
+
+****
+<a name="panelTypeInfo"></a>
+## panelTypeInfo(typeName) ##
+    Retrieves the options data associated with a given panel type when it was registered.
+
+**typeName**  
+Type: String  
+A string that matches a previously registered panel type, case sensitive.  
 
 ****
 <a name="addPanel"></a>
