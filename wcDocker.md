@@ -241,6 +241,17 @@ Default: false
 This parameter remains for legacy purposes, recommended that you use an options object from the previous parameter and use the **isPrivate** option instead.  
 
 ****
+<a name="panelTypes"></a>
+**Version: trunk**  
+## panelTypes(includePrivate) ##
+    Retrieves a list of registered panel types.
+
+**includePrivate**  
+type: Boolean  
+Default: false  
+If set to true, panels registered as private will also appear in the result list.  
+
+****
 <a name="addPanel"></a>
 ## addPanel(typeName, location, targetPanel, rect) ##
     Adds a new instance of a panel type to the window.
