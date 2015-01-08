@@ -322,7 +322,7 @@ An optional rectangle object with the parameters x, y, w, h that give you better
 
 **typeName**  
 Type: String  
-A string that matches a previously registered panel type, case sensitive.  
+A string that matches a previously registered panel type, case sensitive. If left blank, all panels are retrieved.  
 
 ****
 <a name="on"></a>
