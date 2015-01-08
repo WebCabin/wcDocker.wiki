@@ -8,6 +8,7 @@ The public interface for the docking panel, it contains a layout that can be fil
 [Constructor](#wcPanel)  
 [docker()](#docker)  
 [title()](#title)  
+[info()](#info)  
 [layout()](#layout)  
 [focus()](#focus)  
 [isVisible()](#isVisible)  
@@ -56,6 +57,12 @@ The type name of the panel, pre-registered using wcDocker.registerPanelType().
 **title**  
 Type: String  
 If supplied, will assign a new title for this panel.  
+
+****
+<a name="info"></a>
+**Version: Trunk**  
+## info() ##
+    Retrieves the options data associated with this panel's type when it was registered.
 
 ****
 <a name="layout"></a>
