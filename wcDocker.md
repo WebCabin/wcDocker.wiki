@@ -222,6 +222,10 @@ A function or object constructor, or an options object that contains one along w
     Type: String  
     Default: ""  
     An icon name using the Font-Awesome [http://fortawesome.github.io/Font-Awesome/](http://fortawesome.github.io/Font-Awesome/) library.  You must download and link to the library's css file to use them.  
+- **title**  
+    Type: String  
+    Default: The Panels name  
+    An optional parameter that allows you to assign a custom title text for the panel to display independently of the panels original name identifier  
 - **isPrivate**  
     Type: Boolean  
     Default: false  
