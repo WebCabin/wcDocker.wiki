@@ -1,3 +1,8 @@
+# Deprecated #
+**This documentation is outdated! See [http://docker.api.webcabin.org/wcSplitter.html](http://docker.api.webcabin.org/wcSplitter.html) instead!**
+****
+****
+
 wcSplitter API
 ==============
 **Version: 2.1.0**  
