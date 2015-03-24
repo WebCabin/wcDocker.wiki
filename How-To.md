@@ -1,3 +1,9 @@
+# Deprecated #
+**This documentation is outdated! See [http://docker.api.webcabin.org/tutorial-1.0-getting-started.html](http://docker.api.webcabin.org/tutorial-1.0-getting-started.html) instead!**
+****
+****
+
+
 Instructions
 ============
 Begin by creating an instance of the main docker window and assign it a DOM container element. Typically this would be the document body, but there is no restriction if you want to use a smaller area instead.  Multiple main windows can be used, however, no support exists for cross interaction between them (yet?).  Also note that floating windows are not constrained to the given container element, they can float anywhere in the browser window.
