@@ -1,3 +1,8 @@
+# Deprecated #
+**This documentation is outdated! See [http://docker.api.webcabin.org/wcLayout.html](http://docker.api.webcabin.org/wcLayout.html) instead!**
+****
+****
+
 wcLayout API
 ============
 
