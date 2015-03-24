@@ -1,3 +1,9 @@
+# Deprecated #
+**This documentation is outdated! See [http://docker.api.webcabin.org/wcTabFrame.html](http://docker.api.webcabin.org/wcTabFrame.html) instead!**
+****
+****
+
+
 wcTabFrame API
 ==============
 **Version: Trunk**  
