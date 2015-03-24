@@ -1,3 +1,9 @@
+# Deprecated #
+**This documentation is outdated! See [http://docker.api.webcabin.org/wcPanel.html](http://docker.api.webcabin.org/wcPanel.html) instead!**
+****
+****
+
+
 wcPanel API
 ===========
 
